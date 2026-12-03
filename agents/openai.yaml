@@ -1,0 +1,14 @@
+interface:
+  display_name: DOMOTION ART
+  short_description: Create Arabic illustrated motion explainers
+  default_prompt: Use $domotion-art to render an Arabic motion explainer about my
+    idea.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

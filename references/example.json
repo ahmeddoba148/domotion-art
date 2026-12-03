@@ -1,0 +1,1780 @@
+{
+  "version": 1,
+  "title": "ليه القلم القريب بيبان أكبر؟",
+  "scenes": [
+    {
+      "seconds": 6.6,
+      "line": "بص للقلم ده من بعيد. دلوقتي قرّبه من عينك. شوف حجمه اتغيّر إزاي قدامك",
+      "layout": "hook",
+      "label": "حجم القلم",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                76,
+                338,
+                465,
+                622
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 7
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  99,
+                  572
+                ],
+                [
+                  435,
+                  572
+                ]
+              ],
+              "stroke": "line",
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [
+                388,
+                564
+              ],
+              "value": "نفس القلم",
+              "fill": "muted",
+              "size": 14,
+              "bold": true
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                211,
+                439,
+                349,
+                462
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  197,
+                  451
+                ],
+                [
+                  212,
+                  439
+                ],
+                [
+                  212,
+                  462
+                ]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  197,
+                  451
+                ],
+                [
+                  203,
+                  447
+                ],
+                [
+                  203,
+                  455
+                ]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                341,
+                439,
+                354,
+                462
+              ],
+              "fill": "rose",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.65,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "p": 0.27,
+              "scale": 0.65,
+              "dx": 0,
+              "dy": 0
+            },
+            {
+              "p": 0.58,
+              "word": 6,
+              "scale": 2.1,
+              "dx": -6,
+              "dy": 12
+            },
+            {
+              "p": 0.9,
+              "scale": 2.1,
+              "dx": -6,
+              "dy": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [
+                270,
+                317
+              ],
+              "value": "كبر؟",
+              "fill": "clay",
+              "size": 28,
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.62,
+              "opacity": 0
+            },
+            {
+              "p": 0.79,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "accents": [
+        5,
+        10
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "p": 0.39
+        }
+      ],
+      "caption_groups": [
+        5,
+        4,
+        5
+      ]
+    },
+    {
+      "seconds": 6.2,
+      "line": "هنعمل تجربة بسيطة. حط قلم على الترابيزة، وعند طرفها حط قلم تاني زيه بالظبط",
+      "layout": "body",
+      "label": "قلمين زي بعض",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  76,
+                  492
+                ],
+                [
+                  185,
+                  339
+                ],
+                [
+                  361,
+                  339
+                ],
+                [
+                  467,
+                  492
+                ]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                75,
+                491,
+                468,
+                518
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  91,
+                  519
+                ],
+                [
+                  90,
+                  604
+                ]
+              ],
+              "stroke": "ink",
+              "width": 5
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  450,
+                  519
+                ],
+                [
+                  452,
+                  604
+                ]
+              ],
+              "stroke": "ink",
+              "width": 5
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                223,
+                371,
+                361,
+                394
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  209,
+                  383
+                ],
+                [
+                  224,
+                  371
+                ],
+                [
+                  224,
+                  394
+                ]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  209,
+                  383
+                ],
+                [
+                  215,
+                  379
+                ],
+                [
+                  215,
+                  387
+                ]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                353,
+                371,
+                366,
+                394
+              ],
+              "fill": "rose",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "dy": -14
+            },
+            {
+              "p": 0.35,
+              "opacity": 1,
+              "dy": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                186,
+                461,
+                324,
+                484
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  172,
+                  473
+                ],
+                [
+                  187,
+                  461
+                ],
+                [
+                  187,
+                  484
+                ]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  172,
+                  473
+                ],
+                [
+                  178,
+                  469
+                ],
+                [
+                  178,
+                  477
+                ]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                316,
+                461,
+                329,
+                484
+              ],
+              "fill": "rose",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0,
+              "dy": -20
+            },
+            {
+              "p": 0.5,
+              "opacity": 0,
+              "dy": -20
+            },
+            {
+              "p": 0.75,
+              "opacity": 1,
+              "dy": 0
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tap",
+          "p": 0.32
+        },
+        {
+          "type": "tap",
+          "p": 0.72
+        }
+      ]
+    },
+    {
+      "seconds": 7.5,
+      "line": "دلوقتي غمّض عين واحدة. القلم القريب هياخد مساحة أكبر من المشهد اللي عينك شايفاه",
+      "layout": "body",
+      "label": "المساحة اللي شايفها",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  48,
+                  460
+                ],
+                [
+                  79,
+                  438
+                ],
+                [
+                  112,
+                  435
+                ],
+                [
+                  145,
+                  456
+                ],
+                [
+                  110,
+                  479
+                ],
+                [
+                  81,
+                  482
+                ]
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                80,
+                439,
+                116,
+                477
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                91,
+                448,
+                106,
+                467
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                95,
+                449,
+                100,
+                454
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                205,
+                380,
+                343,
+                403
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  191,
+                  392
+                ],
+                [
+                  206,
+                  380
+                ],
+                [
+                  206,
+                  403
+                ]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  191,
+                  392
+                ],
+                [
+                  197,
+                  388
+                ],
+                [
+                  197,
+                  396
+                ]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                335,
+                380,
+                348,
+                403
+              ],
+              "fill": "rose",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0.2,
+              "scale": 0.55,
+              "dx": -2,
+              "dy": 0
+            },
+            {
+              "p": 0.42,
+              "opacity": 1,
+              "scale": 1.3,
+              "dx": -2,
+              "dy": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                326,
+                359,
+                464,
+                382
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  312,
+                  371
+                ],
+                [
+                  327,
+                  359
+                ],
+                [
+                  327,
+                  382
+                ]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  312,
+                  371
+                ],
+                [
+                  318,
+                  367
+                ],
+                [
+                  318,
+                  375
+                ]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                456,
+                359,
+                469,
+                382
+              ],
+              "fill": "rose",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.24,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  456
+                ],
+                [
+                  183,
+                  412
+                ],
+                [
+                  386,
+                  292
+                ]
+              ],
+              "stroke": "clay",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  456
+                ],
+                [
+                  366,
+                  521
+                ]
+              ],
+              "stroke": "clay",
+              "width": 2
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.48,
+              "opacity": 0
+            },
+            {
+              "p": 0.72,
+              "opacity": 0.86
+            }
+          ]
+        }
+      ],
+      "accents": [
+        7
+      ]
+    },
+    {
+      "seconds": 8,
+      "line": "تخيّل خط خارج من عينك لكل طرف من القلم. الخطين دول عاملين زاوية قدام العين",
+      "layout": "body",
+      "label": "من العين للطرفين",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  44,
+                  466
+                ],
+                [
+                  75,
+                  444
+                ],
+                [
+                  108,
+                  441
+                ],
+                [
+                  141,
+                  462
+                ],
+                [
+                  106,
+                  485
+                ],
+                [
+                  77,
+                  488
+                ]
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                76,
+                445,
+                112,
+                483
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                87,
+                454,
+                102,
+                473
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                91,
+                455,
+                96,
+                460
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                392,
+                316,
+                418,
+                580
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  460
+                ],
+                [
+                  400,
+                  322
+                ]
+              ],
+              "stroke": "clay",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  460
+                ],
+                [
+                  400,
+                  574
+                ]
+              ],
+              "stroke": "clay",
+              "width": 3
+            },
+            {
+              "shape": "arc",
+              "box": [
+                75,
+                394,
+                205,
+                526
+              ],
+              "start": 332,
+              "end": 385,
+              "stroke": "clay",
+              "width": 5
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.44,
+              "opacity": 0
+            },
+            {
+              "p": 0.69,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [
+                235,
+                470
+              ],
+              "value": "زاوية الرؤية",
+              "fill": "blue",
+              "size": 20,
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.72,
+              "opacity": 0
+            },
+            {
+              "p": 0.9,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "type": "pop",
+          "p": 0.75
+        }
+      ]
+    },
+    {
+      "seconds": 7.4,
+      "line": "لما القلم يبعد، طوله يفضل ثابت. بس الخطين يقربوا من بعض، والزاوية اللي بينهم تصغر",
+      "layout": "body",
+      "label": "نفس الطول",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  44,
+                  466
+                ],
+                [
+                  75,
+                  444
+                ],
+                [
+                  108,
+                  441
+                ],
+                [
+                  141,
+                  462
+                ],
+                [
+                  106,
+                  485
+                ],
+                [
+                  77,
+                  488
+                ]
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                76,
+                445,
+                112,
+                483
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                87,
+                454,
+                102,
+                473
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                91,
+                455,
+                96,
+                460
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                245,
+                316,
+                270,
+                580
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 4
+            }
+          ],
+          "keys": [
+            {
+              "p": 0
+            },
+            {
+              "p": 0.31
+            },
+            {
+              "p": 0.76,
+              "word": 10,
+              "dx": 141
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  460
+                ],
+                [
+                  256,
+                  322
+                ]
+              ],
+              "stroke": "clay",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  460
+                ],
+                [
+                  256,
+                  574
+                ]
+              ],
+              "stroke": "clay",
+              "width": 3
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0.8
+            },
+            {
+              "p": 0.55,
+              "opacity": 0.8
+            },
+            {
+              "p": 0.81,
+              "opacity": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  460
+                ],
+                [
+                  398,
+                  322
+                ]
+              ],
+              "stroke": "blue",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  140,
+                  460
+                ],
+                [
+                  398,
+                  574
+                ]
+              ],
+              "stroke": "blue",
+              "width": 3
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.56,
+              "opacity": 0
+            },
+            {
+              "p": 0.88,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "accents": [
+        4,
+        13
+      ]
+    },
+    {
+      "seconds": 6.6,
+      "line": "ودي نفس فكرة الصور اللي إيدك فيها تبان أكبر من عمارة. هي ببساطة أقرب للكاميرا",
+      "layout": "body",
+      "label": "خدعة المنظور",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                101,
+                301,
+                449,
+                602
+              ],
+              "fill": "sky",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 5
+            },
+            {
+              "shape": "rect",
+              "box": [
+                268,
+                355,
+                409,
+                586
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  113,
+                  586
+                ],
+                [
+                  435,
+                  586
+                ]
+              ],
+              "stroke": "ink",
+              "width": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                285,
+                374,
+                305,
+                399
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                285,
+                420,
+                305,
+                445
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                285,
+                466,
+                305,
+                491
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                325,
+                374,
+                345,
+                399
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                325,
+                420,
+                345,
+                445
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                325,
+                466,
+                345,
+                491
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                365,
+                374,
+                385,
+                399
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                365,
+                420,
+                385,
+                445
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                365,
+                466,
+                385,
+                491
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  194,
+                  581
+                ],
+                [
+                  134,
+                  495
+                ],
+                [
+                  143,
+                  471
+                ],
+                [
+                  170,
+                  500
+                ],
+                [
+                  164,
+                  411
+                ],
+                [
+                  181,
+                  405
+                ],
+                [
+                  197,
+                  468
+                ],
+                [
+                  194,
+                  385
+                ],
+                [
+                  214,
+                  380
+                ],
+                [
+                  226,
+                  461
+                ],
+                [
+                  234,
+                  395
+                ],
+                [
+                  252,
+                  398
+                ],
+                [
+                  257,
+                  467
+                ],
+                [
+                  272,
+                  422
+                ],
+                [
+                  287,
+                  429
+                ],
+                [
+                  283,
+                  519
+                ],
+                [
+                  252,
+                  578
+                ]
+              ],
+              "fill": "skin",
+              "stroke": "ink",
+              "width": 2
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.36,
+              "dx": -6,
+              "dy": -5
+            },
+            {
+              "p": 0.36,
+              "scale": 0.48,
+              "dx": -6,
+              "dy": -5
+            },
+            {
+              "p": 0.73,
+              "scale": 1.12,
+              "dx": -6,
+              "dy": -5
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "p": 0.64
+        }
+      ]
+    },
+    {
+      "seconds": 7.4,
+      "line": "الخلاصة، القلم نفسه ثابت. اللي اتغيّر هو المسافة، وبالتالي الزاوية اللي عينك شايفة القلم بيها",
+      "layout": "recap",
+      "label": "الخلاصة",
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [
+                54,
+                248,
+                486,
+                638
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 5
+            },
+            {
+              "shape": "text",
+              "at": [
+                270,
+                276
+              ],
+              "value": "ليه القريب بيبان أكبر؟",
+              "fill": "ink",
+              "size": 23,
+              "bold": true
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  80,
+                  404
+                ],
+                [
+                  111,
+                  382
+                ],
+                [
+                  144,
+                  379
+                ],
+                [
+                  177,
+                  400
+                ],
+                [
+                  142,
+                  423
+                ],
+                [
+                  113,
+                  426
+                ]
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                112,
+                383,
+                148,
+                421
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                123,
+                392,
+                138,
+                411
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                127,
+                393,
+                132,
+                398
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [
+                276,
+                319,
+                297,
+                472
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "rect",
+              "box": [
+                423,
+                319,
+                444,
+                472
+              ],
+              "fill": "gold",
+              "stroke": "ink",
+              "width": 2,
+              "radius": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  174,
+                  405
+                ],
+                [
+                  288,
+                  326
+                ]
+              ],
+              "stroke": "clay",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  174,
+                  405
+                ],
+                [
+                  288,
+                  462
+                ]
+              ],
+              "stroke": "clay",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  174,
+                  405
+                ],
+                [
+                  433,
+                  325
+                ]
+              ],
+              "stroke": "blue",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  174,
+                  405
+                ],
+                [
+                  433,
+                  464
+                ]
+              ],
+              "stroke": "blue",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [
+                  75,
+                  498
+                ],
+                [
+                  465,
+                  498
+                ]
+              ],
+              "stroke": "line",
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [
+                375,
+                524
+              ],
+              "value": "١  القلم ثابت",
+              "fill": "olive",
+              "size": 18,
+              "bold": true
+            },
+            {
+              "shape": "text",
+              "at": [
+                375,
+                551
+              ],
+              "value": "٢  المسافة اتغيّرت",
+              "fill": "olive",
+              "size": 18,
+              "bold": true
+            },
+            {
+              "shape": "text",
+              "at": [
+                375,
+                578
+              ],
+              "value": "٣  زاوية الرؤية اتغيّرت",
+              "fill": "clay",
+              "size": 18,
+              "bold": true
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "ellipse",
+              "box": [
+                63,
+                510,
+                86,
+                533
+              ],
+              "fill": "olive",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [
+                75,
+                513
+              ],
+              "value": "١",
+              "fill": "light",
+              "size": 13,
+              "bold": true
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                63,
+                541,
+                86,
+                564
+              ],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [
+                75,
+                544
+              ],
+              "value": "٢",
+              "fill": "light",
+              "size": 13,
+              "bold": true
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                63,
+                572,
+                86,
+                595
+              ],
+              "fill": "clay",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [
+                75,
+                575
+              ],
+              "value": "٣",
+              "fill": "light",
+              "size": 13,
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.25,
+              "opacity": 0
+            },
+            {
+              "p": 0.6,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "accents": [
+        3,
+        7,
+        10
+      ],
+      "sfx": [
+        {
+          "type": "chime",
+          "p": 0.47
+        }
+      ]
+    }
+  ]
+}
