@@ -8,7 +8,8 @@ The complete runnable [example](example.json) shows the format. Use UTF-8 JSON, 
 | --- | --- |
 | `version` | Integer 1 |
 | `title` | Arabic title, used for the script sheet |
-| `byline` | Original label in the upper right, defaults to DOMOTION ART. May be empty. |
+| `branding` | Optional inline brand configuration. The default is an unbranded video. |
+| `byline` | Legacy explicit name. New projects use `branding.name`. |
 | `scenes` | 3–30 complete scene objects. Total length at most 180 seconds. |
 
 ## Scene fields
@@ -44,6 +45,28 @@ A layer has optional `x` and `y` offsets, and either an `items` array of shapes 
 Shapes accept `fill`, `stroke`, `width` as relevant. Use palette names ink, muted, paper, line, grid, clay, rose, olive, blue, sky, navy, sand, light, skin, gold or night. Hex colors work for localized details. Put coordinated detail in the same layer so the elements move together. Rotation and scaling pivot around the drawing layer’s bounding-box center. Use separate layers where parts must rotate around different points.
 
 A keyframe supplies `p` (strictly increasing fractions from 0 to 1) and any of `dx`, `dy`, `scale`, `angle`, `opacity`. Unspecified properties inherit the previous key. `ease` is smooth by default and may be linear. `word` optionally binds the key to a zero-based word index in the current line. Keep word-bound keys in speech order. Place an explicit base key at fraction zero when starting hidden or offset.
+
+## Branding
+
+Save a reusable `brand.json` and render with `--brand brand.json`. All fields are optional, so a simple `{"name":"قناتي"}` works. The same object may appear under `branding` in a storyboard. A separate brand file replaces inline branding. Pass `{}` to remove branding configured in an existing project.
+
+```json
+{
+  "name": "قناتي",
+  "logo": "logo.png",
+  "position": "top-left",
+  "palette": {
+    "paper": "#F5F2EC",
+    "grid": "#ECE6DE",
+    "line": "#D2C8BD",
+    "ink": "#25343C",
+    "clay": "#AD4A31",
+    "blue": "#426276"
+  }
+}
+```
+
+Save the logo as PNG, WebP or JPEG. Use transparent PNG or WebP for a transparent mark. The path is relative to the JSON containing it. The logo keeps its aspect ratio. Positions are `top-left`, `top-right`, `bottom-left` and `bottom-right`. Palette keys are the renderer's named colors above, and values are `#RRGGBB`. Prefer named palette roles in original artwork so the user's palette changes its appearance consistently. Use the same brand file for the preview and narration export.
 
 ## Speech and export
 

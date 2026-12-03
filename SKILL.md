@@ -5,7 +5,7 @@ description: Create reference-style 9:16 Egyptian Arabic illustrated motion expl
 
 # DOMOTION ART
 
-Turn the user's topic into a rendered vertical episode. Read [visual direction](references/visual-direction.md), then [storyboard format](references/storyboard.md). Use [the example](references/example.json) to see the complete executable format. Give the user Arabic output by default. Egyptian speech is supplied as an optional audio file.
+Turn the user's topic into a rendered vertical episode. Read [visual direction](references/visual-direction.md), then [storyboard format](references/storyboard.md). Use [the example](references/example.json) to see the complete executable format. Give the user Arabic output by default. Egyptian speech is supplied as an optional audio file. Start with an unbranded video and add only the visual identity the user provides.
 
 ## Produce an episode
 
@@ -22,6 +22,10 @@ python "<skill>/scripts/domotion.py" verify domotion-art.mp4 --storyboard storyb
 ```
 
 Use `--resolution preview` for fast drafting and the default full resolution for delivery. Inspect the first frame, the first visible change, midpoint diagrams, any overlap during changes and the final recap. Correct clipped art, unreadable lettering, idle passages, accidental blank frames, broken continuity and effects without an on-screen cause. Render the corrected file and link the actual outputs.
+
+## Apply the user's brand
+
+Use the user's own name, logo, color values and preferred corner. Put those choices in a reusable `brand.json` and pass `--brand brand.json` at render time, including on a later render with narration. An empty or omitted brand leaves the video unbranded by default. Keep the reference source's channel marks, signature title cards and watermarks out of the artwork. See [brand options](references/storyboard.md#branding).
 
 ## Add supplied narration
 

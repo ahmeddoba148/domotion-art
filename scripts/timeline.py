@@ -6,11 +6,13 @@ from math import isfinite
 import re
 import unicodedata
 
-from art import ACTORS, SHAPES
+from art import ACTORS, PALETTE, SHAPES
 
 FPS = 30
 STATE = {"dx":0, "dy":0, "scale":1, "angle":0, "opacity":1}
 SOUNDS = {"tap", "pop", "whoosh", "chime"}
+BRAND_POSITIONS = {"top-left", "top-right", "bottom-left", "bottom-right"}
+HEX_COLOR = re.compile(r"#[0-9A-Fa-f]{6}")
 
 
 def require(test, message):
@@ -50,12 +52,33 @@ def validate_shape(item, where):
         require(item.get(name) is None or isinstance(item[name],str),f"{where}: {name} must be a color")
 
 
+
+def validate_brand(brand):
+    require(isinstance(brand,dict),"Branding must be a JSON object")
+    require(not set(brand)-{"name","logo","position","palette"},"Unknown branding field")
+    name = brand.get("name","")
+    require(isinstance(name,str) and len(name)<=48 and "\n" not in name and "\r" not in name,
+            "Brand name must be a single line of up to 48 characters")
+    logo = brand.get("logo")
+    require(logo is None or isinstance(logo,str) and bool(logo.strip()),
+            "Brand logo must be a path to a local image")
+    position = brand.get("position","top-right")
+    require(isinstance(position,str) and position in BRAND_POSITIONS,"Unknown brand position")
+    palette = brand.get("palette",{})
+    require(isinstance(palette,dict) and not set(palette)-set(PALETTE),
+            "Brand palette keys must be built-in palette roles")
+    require(all(isinstance(value,str) and HEX_COLOR.fullmatch(value) for value in palette.values()),
+            "Brand palette values must be #RRGGBB colors")
+    return brand
+
 def validate(plan):
     require(isinstance(plan,dict) and plan.get("version")==1,"Storyboard version must be 1")
     require(isinstance(plan.get("title"),str) and plan["title"].strip(),"Provide a title")
     scenes = plan.get("scenes")
     require(isinstance(scenes,list) and 3 <= len(scenes) <= 30,"Provide 3–30 scenes")
-    require(isinstance(plan.get("byline","DOMOTION ART"),str),"Byline must be text")
+    require(isinstance(plan.get("byline",""),str),"Byline must be text")
+    if "branding" in plan:
+        validate_brand(plan["branding"])
     for index, scene in enumerate(scenes,1):
         where = f"Scene {index}"
         require(isinstance(scene,dict),f"{where}: expected an object")

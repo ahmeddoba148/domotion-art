@@ -3,6 +3,7 @@ from argparse import ArgumentParser
 from array import array
 from bisect import bisect_right
 import json
+import os
 from math import exp, pi, sin
 from pathlib import Path
 import shutil
@@ -13,8 +14,8 @@ import wave
 
 from PIL import Image, ImageDraw, features
 
-from art import H, W, color, page, place, sample, sprite, text, word_row
-from timeline import FPS, captions, keys_for, reconcile, require, timed_scenes, validate, words
+from art import H, PALETTE, W, color, label_font, page, place, sample, sprite, text, word_row
+from timeline import FPS, captions, keys_for, reconcile, require, timed_scenes, validate, validate_brand, words
 
 
 def read_json(path):
@@ -37,11 +38,68 @@ def preflight():
     require(features.check("raqm"),"Install Pillow with libraqm for shaped, right-to-left Arabic text")
 
 
+
+def prepare_brand(plan,storyboard,brand_file=None):
+    if brand_file:
+        branding = validate_brand(read_json(brand_file))
+        base = brand_file.resolve().parent
+    elif "branding" in plan:
+        branding = plan["branding"]
+        base = storyboard.resolve().parent
+    else:
+        # Preserve explicit bylines in existing storyboards.
+        branding = {"name":plan.get("byline","")}
+        base = storyboard.resolve().parent
+    if branding.get("logo"):
+        path = base / branding["logo"]
+        with Image.open(path) as original:
+            require(original.format in {"PNG","WEBP","JPEG"},"Use a PNG, WebP or JPEG brand logo")
+            logo = original.convert("RGBA")
+    else:
+        logo = None
+    return branding,logo
+
+
+def brand_page(scale,palette,branding,logo):
+    canvas = page(scale,palette)
+    name = branding.get("name","").strip()
+    position = branding.get("position","top-right")
+    right = position.endswith("right")
+    y = round((43 if position.startswith("top") else 876)*scale)
+    x = round((494 if right else 46)*scale)
+    if logo is not None:
+        icon = logo.copy()
+        icon.thumbnail((round(79*scale),round(36*scale)),Image.Resampling.LANCZOS)
+        canvas.paste(icon,(x-icon.width if right else x,y),icon)
+        x += (-1 if right else 1)*(icon.width+round(9*scale))
+        y += max(0,(icon.height-round(15*scale))//2)
+    if name:
+        draw = ImageDraw.Draw(canvas)
+        size = round(15*scale)
+        length = draw.textlength(name,font=label_font(name,size,True))
+        if length>238*scale:
+            size = max(1,int(size*238*scale/length))
+        text(draw,(x,y),name,size,"ink",True,"rt" if right else "lt",palette)
+    return canvas
+
+
+def rebase_brand_logo(plan,source,destination):
+    branding = plan.get("branding",{})
+    logo = branding.get("logo")
+    if logo and not Path(logo).is_absolute():
+        path = (source.resolve().parent / logo).resolve()
+        try:
+            branding["logo"] = os.path.relpath(path,destination.resolve().parent)
+        except ValueError:
+            branding["logo"] = str(path)
+    return plan
+
 class Shot:
-    def __init__(self,scene,frames,word_times,scale,background,byline):
-        self.layers = [(layer,sprite(layer,scale),keys_for(layer,word_times,frames/FPS))
+    def __init__(self,scene,frames,word_times,scale,background,palette):
+        self.layers = [(layer,sprite(layer,scale,palette),keys_for(layer,word_times,frames/FPS))
                        for layer in scene["layers"]]
         self.scene = scene
+        self.palette = palette
         self.frames = frames
         self.scale = scale
         self.times = word_times
@@ -54,12 +112,10 @@ class Shot:
         d = ImageDraw.Draw(self.footer)
         rail = 674 if self.kind=="hook" else 683
         d.line((46*scale,rail*scale,494*scale,rail*scale),
-               fill=color("line"),width=max(1,round(scale)))
-        if byline:
-            text(d,(494*scale,43*scale),byline,round(12*scale),"muted",False,"rt")
+               fill=color("line",palette=palette),width=max(1,round(scale)))
         label = scene.get("label","")
         if label:
-            text(d,(270*scale,82*scale),label,round(15*scale),"clay",True)
+            text(d,(270*scale,82*scale),label,round(15*scale),"clay",True,palette=palette)
         mask = Image.new("L",self.page.size)
         m = ImageDraw.Draw(mask)
         m.rectangle((round(32*scale),round(224*scale),round(508*scale),round(rail*scale)-10),fill=255)
@@ -86,7 +142,7 @@ class Shot:
             y, size = 727,20
         word_row(draw,self.tokens[first:last],round(y*s),size,s,round(470*s),active-first,
                  accents=highlights,bold=self.kind=="hook",
-                 progressive=self.scene.get("caption","build")=="build")
+                 progressive=self.scene.get("caption","build")=="build",palette=self.palette)
         return result
 
 
@@ -137,14 +193,18 @@ def effects(plan,path):
         out.writeframes(waveform.tobytes())
 
 
-def render(plan,output,resolution,voice=None,music=None):
+def render(plan,output,resolution,voice=None,music=None,branding=None,logo=None):
     preflight()
     require(output.suffix.lower()==".mp4","Output path must end with .mp4")
     require(voice is None or all("word_times" in scene for scene in plan["scenes"]),
             "Align the supplied speech first to synchronize the burned-in captions and word-linked moves")
+    duration = sum(frames for _,_,frames,_ in timed_scenes(plan))/FPS
     width,height = (W,H) if resolution=="preview" else (W*2,H*2)
     scale = width/W
-    background = page(scale)
+    if branding is None:
+        branding = plan.get("branding",{"name":plan.get("byline","")})
+    palette = {**PALETTE,**branding.get("palette",{})}
+    background = brand_page(scale,palette,branding,logo)
     output.parent.mkdir(parents=True,exist_ok=True)
     previous = None
     with TemporaryDirectory(prefix=".domotion-",dir=output.parent) as tmp:
@@ -157,7 +217,7 @@ def render(plan,output,resolution,voice=None,music=None):
         with subprocess.Popen(encoder,stdin=subprocess.PIPE,stderr=subprocess.PIPE) as proc:
             try:
                 for scene,_,frames,timings in timed_scenes(plan):
-                    shot = Shot(scene,frames,timings,scale,background,plan.get("byline","DOMOTION ART"))
+                    shot = Shot(scene,frames,timings,scale,background,palette)
                     dissolve = 0 if scene.get("transition","dissolve")=="cut" or previous is None else min(8,frames-1)
                     for index in range(frames):
                         current = shot.frame(index)
@@ -188,11 +248,11 @@ def render(plan,output,resolution,voice=None,music=None):
                 next_input += 1
         if len(sources)>1:
             args += ["-filter_complex",";".join(inputs+["".join(sources)+
-                     f"amix=inputs={len(sources)}:duration=longest:normalize=0,alimiter=limit=0.95:latency=1[mix]"]),
+                     f"amix=inputs={len(sources)}:duration=longest:normalize=0,alimiter=limit=0.95:latency=1,atrim=duration={duration:.9f}[mix]"]),
                      "-map","0:v:0","-map","[mix]"]
         else:
             args += ["-map","0:v:0","-map","1:a:0"]
-        args += ["-shortest","-c:v","copy","-c:a","aac","-b:a","160k",
+        args += ["-c:v","copy","-c:a","aac","-b:a","160k",
                  "-movflags","+faststart",str(ready)]
         subprocess.run(args,check=True)
         verify(ready,plan,resolution)
@@ -239,6 +299,7 @@ def main():
     render_cmd.add_argument("--resolution",choices=["preview","full"],default="full")
     render_cmd.add_argument("--voice",type=Path)
     render_cmd.add_argument("--music",type=Path)
+    render_cmd.add_argument("--brand",type=Path,help="Optional reusable branding JSON file")
     align_cmd=sub.add_parser("align")
     align_cmd.add_argument("storyboard",type=Path)
     align_cmd.add_argument("--voice",required=True,type=Path)
@@ -255,7 +316,8 @@ def main():
         if args.action=="validate":
             print(f"Storyboard valid. {len(plan['scenes'])} scenes.")
         elif args.action=="render":
-            render(plan,args.out,args.resolution,args.voice,args.music)
+            branding,logo = prepare_brand(plan,args.storyboard,args.brand)
+            render(plan,args.out,args.resolution,args.voice,args.music,branding,logo)
             print(json.dumps(verify(args.out,plan,args.resolution)))
         elif args.action=="align":
             preflight()
@@ -265,7 +327,7 @@ def main():
             observed=read_json(args.timestamps) if args.timestamps else recognize(args.voice,args.model)
             adjusted=reconcile(plan,observed,duration)
             args.out.parent.mkdir(parents=True,exist_ok=True)
-            write_json(args.out,adjusted)
+            write_json(args.out,rebase_brand_logo(adjusted,args.storyboard,args.out))
             print(json.dumps(adjusted["alignment"]))
         else:
             print(json.dumps(verify(args.video,plan)))

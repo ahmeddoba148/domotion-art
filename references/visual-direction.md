@@ -1,6 +1,6 @@
 # Visual direction
 
-DOMOTION ART is a paper-toned, editorial motion explainer based on structural observations from 27 short vertical references. Use original drawings and a DOMOTION ART byline. The references span about 74–119 seconds and typically end on a standalone illustrated recap.
+DOMOTION ART is a paper-toned, editorial motion explainer based on structural observations from 27 short vertical references. Use original drawings. The supplied reference material guides the explanatory movement, page rhythm and visual hierarchy. Branding comes from the user, with an unbranded video as the default. The references span about 74–119 seconds and typically end on a standalone illustrated recap.
 
 ## Page and typography
 
@@ -14,7 +14,7 @@ DOMOTION ART is a paper-toned, editorial motion explainer based on structural ob
 | Beat | What to show |
 | --- | --- |
 | 0–3s | An immediately identifiable object or situation. Show the change inside the scene. A room can go dark, a part can detach, a counter can jump, a viewer's comparison can sweep across the frame. |
-| 3–9s | Finish the question through a second consequence or contrast. A brief original mark or label is optional when it fits the pace. |
+| 3–9s | Finish the question through a second consequence or contrast. A short explanatory label can orient the viewer when the beat needs it. |
 | Early explanation | Establish the whole object, then reveal the relevant layer or component. A labeled outline or cross-section can reuse the same silhouette. |
 | Mechanism | Give each cause, signal, blockage or state change its own animation. Use arrow, count, labels or a physical part only when they advance the explanation. |
 | Comparison | Show normal vs changed in a split layout, duplicated diagram, or return to a familiar original location. A familiar analogy should map to the same cause. |

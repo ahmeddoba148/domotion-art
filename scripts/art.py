@@ -8,7 +8,7 @@ W, H = 540, 960
 FONT_DIR = Path(__file__).resolve().parents[1] / "assets"
 PALETTE = {
     "ink": "#262926", "muted": "#66695a", "paper": "#eee7cc", "line": "#bbb496",
-    "grid": "#e0d7b7", "clay": "#a7422b", "rose": "#d4866f", "olive": "#61704a",
+    "grid": "#e9e1c4", "clay": "#a7422b", "rose": "#d4866f", "olive": "#61704a",
     "blue": "#42627b", "sky": "#adccd5", "navy": "#283849", "sand": "#d2b484",
     "light": "#f8f1dd", "skin": "#dca380", "gold": "#e2b94c", "night": "#262d38",
 }
@@ -16,9 +16,9 @@ SHAPES = {"rect", "ellipse", "line", "polygon", "arc", "text"}
 ACTORS = {"person", "phone", "car", "chair", "door", "clock", "lamp", "window", "bed"}
 
 
-def color(value, default="ink"):
+def color(value, default="ink", palette=PALETTE):
     value = value or default
-    return PALETTE.get(value, value)
+    return palette.get(value,value)
 
 
 @lru_cache(maxsize=96)
@@ -38,13 +38,13 @@ def label_font(content, size, bold):
     return font(size,bold,fallback)
 
 
-def text(draw, xy, content, size, fill="ink", bold=False, anchor="mt"):
-    draw.text(xy, content, font=label_font(content,size,bold), fill=color(fill), anchor=anchor,
+def text(draw, xy, content, size, fill="ink", bold=False, anchor="mt", palette=PALETTE):
+    draw.text(xy, content, font=label_font(content,size,bold), fill=color(fill,palette=palette), anchor=anchor,
               direction="rtl" if has_arabic(content) else "ltr")
 
 
 def word_row(draw, words, y, size, visual_scale, limit, active, accents=(),
-             bold=False, progressive=True):
+             bold=False, progressive=True, palette=PALETTE):
     if not words:
         return
     def word_font(word, pixels):
@@ -65,15 +65,15 @@ def word_row(draw, words, y, size, visual_scale, limit, active, accents=(),
             fill = "clay" if index in accents else "ink"
             if not progressive and index == active:
                 fill = "clay"
-            draw.text((x, y), word, font=word_font(word,pixels), fill=color(fill), anchor="rt", direction="rtl")
+            draw.text((x, y), word, font=word_font(word,pixels), fill=color(fill,palette=palette), anchor="rt", direction="rtl")
         x -= width + gap
 
 
-def element(draw, item, scale):
+def element(draw, item, scale, palette):
     kind = item["shape"]
     line_width = max(1, round(item.get("width", 2) * scale))
-    fill = color(item["fill"]) if item.get("fill") else None
-    stroke = color(item["stroke"]) if item.get("stroke") else None
+    fill = color(item["fill"],palette=palette) if item.get("fill") else None
+    stroke = color(item["stroke"],palette=palette) if item.get("stroke") else None
     if kind in {"rect", "ellipse", "arc"}:
         box = [round(value * scale) for value in item["box"]]
     if kind == "rect":
@@ -83,17 +83,17 @@ def element(draw, item, scale):
         draw.ellipse(box, fill=fill, outline=stroke, width=line_width)
     elif kind == "arc":
         draw.arc(box, item.get("start", 0), item.get("end", 180),
-                 fill=stroke or color("ink"), width=line_width)
+                 fill=stroke or color("ink",palette=palette), width=line_width)
     elif kind in {"line", "polygon"}:
         points = [(round(x*scale), round(y*scale)) for x, y in item["points"]]
         if kind == "line":
-            draw.line(points, fill=stroke or color("ink"), width=line_width, joint="curve")
+            draw.line(points, fill=stroke or color("ink",palette=palette), width=line_width, joint="curve")
         else:
             draw.polygon(points, fill=fill, outline=stroke, width=line_width)
     elif kind == "text":
         x, y = (round(value*scale) for value in item["at"])
         text(draw, (x,y), item["value"], round(item.get("size", 17)*scale),
-             item.get("fill", "ink"), item.get("bold", False), item.get("anchor","mt"))
+             item.get("fill", "ink"), item.get("bold", False), item.get("anchor","mt"),palette)
 
 
 def rect(box, fill="paper", radius=0, stroke="ink"):
@@ -169,28 +169,28 @@ def actor(item):
             rect((208,79,220,108),"sand",3)]
 
 
-def sprite(layer, scale):
+def sprite(layer, scale, palette):
     items = layer.get("items")
     if items is None:
         items = actor(layer)
     canvas = Image.new("RGBA",(round(W*scale),round(H*scale)))
     d = ImageDraw.Draw(canvas)
     for item in items:
-        element(d,item,scale)
+        element(d,item,scale,palette)
     box = canvas.getbbox()
     if box is None:
         raise ValueError("Layer produced empty artwork")
     return canvas.crop(box), (box[0],box[1])
 
 
-def page(scale):
-    canvas = Image.new("RGB",(round(W*scale),round(H*scale)),color("paper"))
+def page(scale,palette):
+    canvas = Image.new("RGB",(round(W*scale),round(H*scale)),color("paper",palette=palette))
     d = ImageDraw.Draw(canvas)
     for x in range(41, W-30, 22):
-        d.line((x*scale,25*scale,x*scale,935*scale), fill="#e9e1c4",width=1)
+        d.line((x*scale,25*scale,x*scale,935*scale), fill=color("grid",palette=palette),width=1)
     for y in range(41,H-30,22):
-        d.line((24*scale,y*scale,516*scale,y*scale), fill="#e9e1c4",width=1)
-    d.rectangle((17*scale,18*scale,523*scale,942*scale),outline=color("line"),width=1)
+        d.line((24*scale,y*scale,516*scale,y*scale), fill=color("grid",palette=palette),width=1)
+    d.rectangle((17*scale,18*scale,523*scale,942*scale),outline=color("line",palette=palette),width=1)
     return canvas
 
 

@@ -23,6 +23,10 @@ python scripts/domotion.py verify output/domotion-art.mp4 --storyboard reference
 
 Add `--resolution preview` for a 540×960 draft at 30 fps.
 
+## Set your visual identity
+
+Videos are unbranded by default. To apply your identity, save a `brand.json` with your name, logo path, placement, and palette, then pass `--brand brand.json` on each render. Keep the logo file next to the configuration or reference its local path. See the [branding fields and example](references/storyboard.md#branding).
+
 ## Add an Egyptian Arabic recording
 
 The rendering pipeline runs locally. Supply a finished WAV, M4A or MP3 and timestamped words from the recording provider, or use a locally installed faster-whisper model to estimate the timings:
