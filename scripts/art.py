@@ -1,6 +1,8 @@
 """Illustrate and animate original flat artwork using coordinates on a 540×960 page."""
 from functools import lru_cache
+from itertools import groupby
 from pathlib import Path
+from unicodedata import bidirectional
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -24,7 +26,8 @@ def color(value, default="ink", palette=PALETTE):
 @lru_cache(maxsize=96)
 def font(size, bold, fallback=False):
     if fallback:
-        return ImageFont.truetype(str(FONT_DIR / "DejaVuSans-Fallback.ttf"), size)
+        variant = "-Bold" if bold else ""
+        return ImageFont.truetype(str(FONT_DIR / f"DejaVuSans-Fallback{variant}.ttf"),size)
     kind = "Bold" if bold else "Regular"
     return ImageFont.truetype(str(FONT_DIR / f"NotoSansArabic-{kind}.ttf"), size)
 
@@ -43,30 +46,60 @@ def text(draw, xy, content, size, fill="ink", bold=False, anchor="mt", palette=P
               direction="rtl" if has_arabic(content) else "ltr")
 
 
-def word_row(draw, words, y, size, visual_scale, limit, active, accents=(),
-             bold=False, progressive=True, palette=PALETTE):
-    if not words:
-        return
-    def word_font(word, pixels):
-        return label_font(word,pixels,bold)
-    pixels = round(size * visual_scale)
-    gap = round(size * visual_scale * .28)
-    widths = [draw.textlength(word, font=word_font(word,pixels), direction="rtl") for word in words]
-    line_width = sum(widths) + (len(widths)-1)*gap
-    if line_width > limit:
-        smaller_size = max(9, int(size * limit / line_width))
-        pixels = round(smaller_size * visual_scale)
-        widths = [draw.textlength(word, font=word_font(word,pixels), direction="rtl") for word in words]
-        gap = round(smaller_size * visual_scale * .28)
-        line_width = sum(widths) + (len(widths)-1)*gap
-    x = W*visual_scale/2 + line_width/2
-    for index, (word, width) in enumerate(zip(words, widths)):
-        if not progressive or index <= active:
-            fill = "clay" if index in accents else "ink"
-            if not progressive and index == active:
-                fill = "clay"
-            draw.text((x, y), word, font=word_font(word,pixels), fill=color(fill,palette=palette), anchor="rt", direction="rtl")
-        x -= width + gap
+def caption_direction(word):
+    directions = {bidirectional(letter) for letter in word}
+    return "ltr" if directions & {"L","EN","AN"} and not directions & {"R","AL"} else "rtl"
+
+
+def caption_layout(words,baseline,size,scale):
+    """Place every word on a shared baseline before the caption is revealed."""
+    limit = round(456*scale)
+    pixels = round(size*scale)
+    while True:
+        gap = round(pixels*.26)
+        measured = []
+        for index,word in enumerate(words):
+            face = label_font(word,pixels,True)
+            direction = caption_direction(word)
+            left,_,right,_ = face.getbbox(word,anchor="rs",direction=direction)
+            measured.append((index,word,face,direction,left,right))
+
+        def width(row):
+            return sum(right-left for _,_,_,_,left,right in row) + gap*(len(row)-1)
+
+        if width(measured)<=limit:
+            rows = [measured]
+            break
+        splits = [(measured[:i],measured[i:]) for i in range(1,len(measured))]
+        fits = [pair for pair in splits if max(map(width,pair))<=limit]
+        if fits:
+            rows = min(fits,key=lambda pair:(min(map(len,pair))==1,abs(width(pair[0])-width(pair[1]))))
+            break
+        pixels -= 1
+        if pixels==0:
+            raise ValueError("Caption is too long to fit. Split it into shorter phrases.")
+
+    placed = []
+    for line_index,row in enumerate(rows):
+        right_edge = W*scale/2 + width(row)/2
+        y = round(baseline*scale) + line_index*round(size*scale*1.4)
+        for direction,group in groupby(row,key=lambda item:item[3]):
+            run = list(group)
+            if direction=="ltr":
+                run.reverse()
+            for index,word,face,direction,left,right in run:
+                placed.append((index,word,face,direction,(right_edge-right,y)))
+                right_edge -= (right-left)+gap
+    return placed
+
+
+def draw_caption(draw,layout,active,accents,progressive,palette):
+    for index,word,face,direction,xy in layout:
+        if not progressive or index<=active:
+            accent = index in accents or (not progressive and index==active)
+            fill = color("clay" if accent else "ink",palette=palette)
+            draw.text(xy,word,font=face,fill=fill,anchor="rs",direction=direction)
+
 
 
 def element(draw, item, scale, palette):

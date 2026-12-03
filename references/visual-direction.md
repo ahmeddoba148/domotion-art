@@ -6,7 +6,7 @@ DOMOTION ART is a paper-toned, editorial motion explainer based on structural ob
 
 - Work in a 540×960 virtual page. Delivery is 1080×1920 at 30 fps. The palette and page are part of the renderer. Use softly ruled cream paper, a thin inset border, near-black outlines, and subdued brick, olive and slate-blue accents.
 - Stage artwork inside x32–508, y224–664. Leave air around the diagram, and extend toward the sides for a truly wide view. Keep essential marks inside x45–495. Use the label at y82 to orient the viewer only when it adds information.
-- Preserve the deliberate negative space, flat color and restrained text hierarchy. Use short Arabic terms with clear visual counterparts. The top line carries the opening. The lower line carries spoken captions in the body. The renderer builds from right to left.
+- Preserve the deliberate negative space, flat color and restrained text hierarchy. Use short Arabic terms with clear visual counterparts. The top line carries the opening. The lower line carries spoken captions in the body. The renderer builds from right to left with a bold mobile-readable face, a common baseline and even spacing. Long captions wrap into two balanced lines, with positions reserved before individual words appear.
 - Color has meaning. Use clay for a contradiction, heat, warning or key number, blue for a path or neutral mechanism, olive for a resolved state. Keep these roles consistent throughout the episode.
 
 ## Typical progression

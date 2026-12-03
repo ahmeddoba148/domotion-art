@@ -14,7 +14,7 @@ import wave
 
 from PIL import Image, ImageDraw, features
 
-from art import H, PALETTE, W, color, label_font, page, place, sample, sprite, text, word_row
+from art import H, PALETTE, W, caption_layout, color, draw_caption, label_font, page, place, sample, sprite, text
 from timeline import FPS, captions, keys_for, reconcile, require, timed_scenes, validate, validate_brand, words
 
 
@@ -104,9 +104,14 @@ class Shot:
         self.scale = scale
         self.times = word_times
         self.starts = [start for start,_ in word_times]
-        self.groups = captions(scene)
-        self.tokens = words(scene)
         self.kind = scene.get("layout","body")
+        baseline,size = (143,29) if self.kind=="hook" else (756,27)
+        tokens = words(scene)
+        accents = scene.get("accents",[])
+        self.captions = [(first,last,caption_layout(tokens[first:last],baseline,size,scale),
+                          {i-first for i in accents if first<=i<last})
+                         for first,last in captions(scene)]
+        self.progressive_caption = scene.get("caption","build")=="build"
         self.page = background.copy()
         self.footer = background.copy()
         d = ImageDraw.Draw(self.footer)
@@ -132,17 +137,9 @@ class Shot:
         active = bisect_right(self.starts,now)-1
         if active<0 or now>self.times[-1][1]+.38:
             return result
-        s = self.scale
-        draw = ImageDraw.Draw(result)
-        first,last = next((a,b) for a,b in self.groups if a<=active<b)
-        highlights = [i-first for i in self.scene.get("accents",[]) if first<=i<last]
-        if self.kind=="hook":
-            y, size = 116,25
-        else:
-            y, size = 727,20
-        word_row(draw,self.tokens[first:last],round(y*s),size,s,round(470*s),active-first,
-                 accents=highlights,bold=self.kind=="hook",
-                 progressive=self.scene.get("caption","build")=="build",palette=self.palette)
+        first,_,layout,accents = next(group for group in self.captions if group[0]<=active<group[1])
+        draw_caption(ImageDraw.Draw(result),layout,active-first,accents,
+                     self.progressive_caption,self.palette)
         return result
 
 
