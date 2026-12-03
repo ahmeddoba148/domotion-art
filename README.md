@@ -23,6 +23,15 @@ python scripts/domotion.py verify output/domotion-art.mp4 --storyboard reference
 
 Add `--resolution preview` for a 540×960 draft at 30 fps.
 
+## Production examples
+
+The [episode library](references/production.md) includes near/far perspective, a hinged clothespin, and condensation on a glass. These use animated traces attached to moving artwork, hinge pivots, exterior-to-interior reveals, and a numbered recap. Inspect a draft by running:
+
+```sh
+python scripts/domotion.py render references/episodes/perspective.json --resolution preview --out output/perspective-preview.mp4
+python scripts/review.py references/episodes/perspective.json output/perspective-preview.mp4 --out output/perspective-review
+```
+
 ## Set your visual identity
 
 Videos are unbranded by default. To apply your identity, save a `brand.json` with your name, logo path, placement, and palette, then pass `--brand brand.json` on each render. Keep the logo file next to the configuration or reference its local path. See the [branding fields and example](references/storyboard.md#branding).

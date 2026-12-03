@@ -1,0 +1,3217 @@
+{
+  "version": 1,
+  "title": "ليه القلم القريب بيبان أكبر؟",
+  "scenes": [
+    {
+      "seconds": 5.5,
+      "line": "القلمين دول قدّ بعض. أول ما واحد يقرب، شكله يكبر قدام عينك.",
+      "layout": "hook",
+      "label": "القلم القريب",
+      "transition": "dissolve",
+      "sfx": [
+        {
+          "type": "whoosh",
+          "p": 0.19
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [48, 276, 492, 638],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 5,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [71, 294, 161, 398],
+              "fill": "sky",
+              "stroke": "line",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [115, 295],
+                [115, 398]
+              ],
+              "stroke": "light",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [73, 340],
+                [159, 340]
+              ],
+              "stroke": "light",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [73, 378],
+                [97, 360],
+                [111, 373],
+                [136, 353],
+                [159, 377],
+                [159, 396],
+                [73, 396]
+              ],
+              "fill": "olive",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [381, 310, 462, 362],
+              "fill": "sand",
+              "stroke": "line",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [389, 334],
+                [451, 334]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [75, 467],
+                [166, 343],
+                [390, 343],
+                [464, 467],
+                [464, 511],
+                [75, 511]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [75, 467],
+                [464, 467]
+              ],
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [93, 511],
+                [90, 595]
+              ],
+              "stroke": "ink",
+              "width": 5
+            },
+            {
+              "shape": "line",
+              "points": [
+                [448, 511],
+                [453, 595]
+              ],
+              "stroke": "ink",
+              "width": 5
+            },
+            {
+              "shape": "line",
+              "points": [
+                [54, 595],
+                [486, 595]
+              ],
+              "stroke": "line",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [124.1, 392],
+                [419.9, 392]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [116.9, 416],
+                [427.1, 416]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [110.0, 439],
+                [434.0, 439]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [219, 350],
+                [171, 463]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [272, 347],
+                [256, 466]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [327, 347],
+                [342, 465]
+              ],
+              "stroke": "line",
+              "width": 1
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [232, 366, 333, 386],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [219, 376],
+                [233, 366],
+                [233, 386]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [219, 376],
+                [225, 371],
+                [225, 381]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [234, 373],
+                [319, 373]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [234, 380],
+                [319, 380]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [318, 366, 326, 386],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 1,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [326, 366, 337, 386],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 3,
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [202, 444, 338, 464],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [189, 454],
+                [203, 444],
+                [203, 464]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [189, 454],
+                [195, 449],
+                [195, 459]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [204, 451],
+                [324, 451]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [204, 458],
+                [324, 458]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [323, 444, 331, 464],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 1,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [331, 444, 342, 464],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 3,
+              "width": 1
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [452, 460],
+                [444.2, 458.32],
+                [436.8, 456.34],
+                [429.77, 454.12],
+                [423.07, 451.74],
+                [416.7, 449.26],
+                [410.62, 446.75],
+                [404.82, 444.28],
+                [399.26, 441.93],
+                [393.92, 439.75],
+                [388.78, 437.82],
+                [383.82, 436.22],
+                [379.0, 435.0],
+                [375.19, 433.97],
+                [371.29, 433.38],
+                [367.31, 433.17],
+                [363.3, 433.33],
+                [359.27, 433.83],
+                [355.25, 434.62],
+                [351.28, 435.69],
+                [347.37, 437.0],
+                [343.56, 438.52],
+                [339.88, 440.21],
+                [336.35, 442.05],
+                [333.0, 444.0],
+                [329.74, 444.41],
+                [326.47, 444.66],
+                [323.23, 444.83],
+                [320.07, 444.96],
+                [317.02, 445.13],
+                [314.12, 445.38],
+                [311.41, 445.77],
+                [308.93, 446.37],
+                [306.7, 447.23],
+                [304.78, 448.42],
+                [303.2, 449.99],
+                [302.0, 452.0],
+                [301.66, 454.85],
+                [302.1, 457.41],
+                [303.27, 459.67],
+                [305.11, 461.63],
+                [307.58, 463.28],
+                [310.62, 464.62],
+                [314.19, 465.66],
+                [318.22, 466.37],
+                [322.67, 466.77],
+                [327.49, 466.84],
+                [332.61, 466.58],
+                [338.0, 466.0],
+                [341.57, 465.57],
+                [344.81, 465.29],
+                [347.78, 465.2],
+                [350.52, 465.33],
+                [353.08, 465.71],
+                [355.5, 466.38],
+                [357.84, 467.35],
+                [360.15, 468.67],
+                [362.47, 470.36],
+                [364.85, 472.46],
+                [367.35, 474.99],
+                [370.0, 478.0],
+                [375.03, 482.98],
+                [380.59, 487.42],
+                [386.61, 491.31],
+                [393.04, 494.67],
+                [399.81, 497.48],
+                [406.88, 499.75],
+                [414.17, 501.48],
+                [421.63, 502.67],
+                [429.2, 503.31],
+                [436.83, 503.42],
+                [444.45, 502.98],
+                [452.0, 502.0]
+              ],
+              "fill": "skin",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [432, 464, 461, 505],
+              "fill": "blue",
+              "stroke": "ink",
+              "radius": 4,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [437, 469],
+                [437, 500]
+              ],
+              "stroke": "light",
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.69,
+              "dx": 41,
+              "dy": -57
+            },
+            {
+              "p": 0.045,
+              "scale": 0.69,
+              "dx": 41,
+              "dy": -57
+            },
+            {
+              "p": 0.34,
+              "scale": 1.55,
+              "dx": -37,
+              "dy": 64
+            },
+            {
+              "p": 1,
+              "scale": 1.55,
+              "dx": -37,
+              "dy": 64
+            }
+          ],
+          "origin": [274, 456]
+        },
+        {
+          "items": [
+            {
+              "shape": "ellipse",
+              "box": [150, 354, 172, 376],
+              "fill": "blue",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [161, 356],
+              "value": "1",
+              "size": 12,
+              "fill": "light",
+              "bold": true
+            },
+            {
+              "shape": "ellipse",
+              "box": [116, 490, 138, 512],
+              "fill": "clay",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [127, 492],
+              "value": "2",
+              "size": 12,
+              "fill": "light",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.33,
+              "opacity": 0
+            },
+            {
+              "p": 0.52,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "The foreground pencil grows in-frame while the rear pencil holds."
+    },
+    {
+      "seconds": 6.4,
+      "line": "حطهم جنب نفس المسطرة. الطرفين بيقفوا عند نفس العلامتين، يبقى طولهم واحد.",
+      "layout": "body",
+      "label": "نفس المسطرة",
+      "transition": "cut",
+      "sfx": [
+        {
+          "type": "tap",
+          "p": 0.27
+        },
+        {
+          "type": "tap",
+          "p": 0.34
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [92, 325, 454, 599],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 6,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [184, 515, 389, 546],
+              "fill": "sand",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [190, 518],
+                [190, 536]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [202, 518],
+                [202, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [214, 518],
+                [214, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [226, 518],
+                [226, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [238, 518],
+                [238, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [250, 518],
+                [250, 536]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [262, 518],
+                [262, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [274, 518],
+                [274, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [286, 518],
+                [286, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [298, 518],
+                [298, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [310, 518],
+                [310, 536]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [322, 518],
+                [322, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [334, 518],
+                [334, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [346, 518],
+                [346, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [358, 518],
+                [358, 527]
+              ],
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [370, 518],
+                [370, 536]
+              ],
+              "stroke": "ink",
+              "width": 1
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [203, 384, 377, 404],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [190, 394],
+                [204, 384],
+                [204, 404]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [190, 394],
+                [196, 389],
+                [196, 399]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [205, 391],
+                [363, 391]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [205, 398],
+                [363, 398]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [362, 384, 370, 404],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 1,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [370, 384, 381, 404],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 3,
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "dx": 62
+            },
+            {
+              "p": 0.27,
+              "dx": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [203, 456, 377, 476],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [190, 466],
+                [204, 456],
+                [204, 476]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [190, 466],
+                [196, 461],
+                [196, 471]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [205, 463],
+                [363, 463]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [205, 470],
+                [363, 470]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [362, 456, 370, 476],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 1,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [370, 456, 381, 476],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 3,
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "dx": -67
+            },
+            {
+              "p": 0.34,
+              "dx": 0
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [190, 370],
+              [190, 545]
+            ],
+            "stroke": "blue",
+            "width": 2,
+            "arrow": false,
+            "dash": 4
+          },
+          "keys": [
+            {
+              "p": 0,
+              "progress": 0
+            },
+            {
+              "p": 0.36,
+              "progress": 0
+            },
+            {
+              "p": 0.67,
+              "progress": 1
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [381, 370],
+              [381, 545]
+            ],
+            "stroke": "blue",
+            "width": 2,
+            "arrow": false,
+            "dash": 4
+          },
+          "keys": [
+            {
+              "p": 0,
+              "progress": 0
+            },
+            {
+              "p": 0.41,
+              "progress": 0
+            },
+            {
+              "p": 0.72,
+              "progress": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [282, 561],
+              "value": "طول واحد",
+              "size": 20,
+              "fill": "olive",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.62,
+              "opacity": 0
+            },
+            {
+              "p": 0.82,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "Both sets of pencil ends settle on the same ruler guides."
+    },
+    {
+      "seconds": 7.4,
+      "line": "تخيّل خط من عينك لأعلى القلم، وخط لطرفه التاني. بينهم زاوية بتتفتح وتقفل.",
+      "layout": "body",
+      "label": "من العين للطرفين",
+      "transition": "dissolve",
+      "sfx": [
+        {
+          "type": "tap",
+          "p": 0.35
+        },
+        {
+          "type": "tap",
+          "p": 0.55
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [42, 278, 498, 641],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 4,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [153, 473],
+                [482, 473]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "text",
+              "at": [351, 305],
+              "value": "طرفين لنفس القلم",
+              "size": 17,
+              "fill": "ink",
+              "bold": true
+            }
+          ],
+          "keys": []
+        },
+        {
+          "trace": {
+            "points": [
+              [161, 473],
+              {
+                "layer": "pencil",
+                "at": [285, 347]
+              }
+            ],
+            "stroke": "clay",
+            "width": 3,
+            "arrow": false
+          },
+          "keys": [
+            {
+              "p": 0,
+              "progress": 0
+            },
+            {
+              "p": 0.34,
+              "progress": 1
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [161, 473],
+              {
+                "layer": "pencil",
+                "at": [285, 598]
+              }
+            ],
+            "stroke": "clay",
+            "width": 3,
+            "arrow": false
+          },
+          "keys": [
+            {
+              "p": 0,
+              "progress": 0
+            },
+            {
+              "p": 0.25,
+              "progress": 0
+            },
+            {
+              "p": 0.53,
+              "progress": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [53, 474],
+                [60.27, 464.53],
+                [68.45, 456.63],
+                [77.41, 450.34],
+                [86.96, 445.7],
+                [96.96, 442.74],
+                [107.25, 441.5],
+                [117.66, 442.01],
+                [128.04, 444.3],
+                [138.22, 448.41],
+                [148.05, 454.37],
+                [157.36, 462.22],
+                [166.0, 472.0],
+                [158.72, 480.82],
+                [150.48, 488.26],
+                [141.45, 494.25],
+                [131.81, 498.74],
+                [121.73, 501.68],
+                [111.38, 503.0],
+                [100.91, 502.66],
+                [90.52, 500.59],
+                [80.36, 496.75],
+                [70.61, 491.07],
+                [61.43, 483.51],
+                [53.0, 474.0]
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [84, 450, 132, 498],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [95, 461, 121, 487],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [101, 460, 110, 469],
+              "fill": "light",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [59, 457],
+                [65.3, 448.54],
+                [72.57, 441.62],
+                [80.62, 436.22],
+                [89.26, 432.3],
+                [98.28, 429.82],
+                [107.5, 428.75],
+                [116.72, 429.06],
+                [125.74, 430.7],
+                [134.38, 433.66],
+                [142.43, 437.88],
+                [149.7, 443.34],
+                [156.0, 450.0]
+              ],
+              "stroke": "ink",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [78, 503],
+                [82.79, 504.6],
+                [87.65, 505.92],
+                [92.56, 506.94],
+                [97.52, 507.67],
+                [102.5, 508.1],
+                [107.5, 508.25],
+                [112.5, 508.1],
+                [117.48, 507.67],
+                [122.44, 506.94],
+                [127.35, 505.92],
+                [132.21, 504.6],
+                [137.0, 503.0]
+              ],
+              "stroke": "line",
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.95
+            },
+            {
+              "p": 0.39,
+              "scale": 1.04
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [273, 376],
+                [285, 347],
+                [297, 376]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [281, 358],
+                [285, 347],
+                [289, 358]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [273, 376, 297, 577],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [273, 577, 297, 586],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [273, 586, 297, 598],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 4,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [281, 379],
+                [281, 574]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [289, 379],
+                [289, 574]
+              ],
+              "stroke": "clay",
+              "width": 1
+            }
+          ],
+          "keys": [],
+          "id": "pencil"
+        },
+        {
+          "trace": {
+            "points": [
+              {
+                "layer": "pencil",
+                "at": [285, 347]
+              },
+              [161, 473],
+              {
+                "layer": "pencil",
+                "at": [285, 598]
+              }
+            ],
+            "stroke": "blue",
+            "width": 3,
+            "arrow": false,
+            "arc_radius": 75
+          },
+          "keys": [
+            {
+              "p": 0,
+              "progress": 0
+            },
+            {
+              "p": 0.44,
+              "progress": 0
+            },
+            {
+              "p": 0.68,
+              "progress": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [241, 486],
+              "value": "زاوية الرؤية",
+              "size": 15,
+              "fill": "blue",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.55,
+              "opacity": 0
+            },
+            {
+              "p": 0.75,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "Two rays visibly grow from the eye to the real pencil ends."
+    },
+    {
+      "seconds": 8.5,
+      "line": "ثبّت طول القلم وبعّده. مكانه اتغيّر، والزاوية الزرقا بقت أضيق من الزاوية الحمرا.",
+      "layout": "body",
+      "label": "نفس القلم بيتحرّك",
+      "transition": "cut",
+      "sfx": [
+        {
+          "type": "whoosh",
+          "p": 0.34
+        },
+        {
+          "type": "tap",
+          "p": 0.66
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [40, 280, 500, 651],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 4,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [42, 281, 245, 648],
+              "fill": "#f2e4d4",
+              "stroke": null,
+              "radius": 3,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [245, 281, 498, 648],
+              "fill": "#e9eddf",
+              "stroke": null,
+              "radius": 3,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [161, 473],
+                [478, 473]
+              ],
+              "stroke": "line",
+              "width": 1
+            }
+          ],
+          "keys": []
+        },
+        {
+          "trace": {
+            "points": [
+              [252, 317],
+              [161, 473],
+              [252, 621]
+            ],
+            "stroke": "clay",
+            "width": 3,
+            "arrow": false,
+            "arc_radius": 153,
+            "fill": "rose"
+          },
+          "keys": [
+            {
+              "p": 0
+            },
+            {
+              "p": 0.45,
+              "opacity": 0.44
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [161, 473],
+              [252, 317]
+            ],
+            "stroke": "clay",
+            "width": 2,
+            "arrow": false,
+            "dash": 5
+          },
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0.65
+            },
+            {
+              "p": 0.5,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [161, 473],
+              [252, 621]
+            ],
+            "stroke": "clay",
+            "width": 2,
+            "arrow": false,
+            "dash": 5
+          },
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0.65
+            },
+            {
+              "p": 0.5,
+              "opacity": 0.45
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              {
+                "layer": "slide",
+                "at": [252, 317]
+              },
+              [161, 473],
+              {
+                "layer": "slide",
+                "at": [252, 621]
+              }
+            ],
+            "stroke": "blue",
+            "width": 3,
+            "arrow": false,
+            "arc_radius": 137,
+            "fill": "sky"
+          },
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.28,
+              "opacity": 0
+            },
+            {
+              "p": 0.59,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [161, 473],
+              {
+                "layer": "slide",
+                "at": [252, 317]
+              }
+            ],
+            "stroke": "blue",
+            "width": 3,
+            "arrow": false
+          },
+          "keys": []
+        },
+        {
+          "trace": {
+            "points": [
+              [161, 473],
+              {
+                "layer": "slide",
+                "at": [252, 621]
+              }
+            ],
+            "stroke": "blue",
+            "width": 3,
+            "arrow": false
+          },
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [48, 474],
+                [55.27, 464.53],
+                [63.45, 456.63],
+                [72.41, 450.34],
+                [81.96, 445.7],
+                [91.96, 442.74],
+                [102.25, 441.5],
+                [112.66, 442.01],
+                [123.04, 444.3],
+                [133.22, 448.41],
+                [143.05, 454.37],
+                [152.36, 462.22],
+                [161.0, 472.0],
+                [153.72, 480.82],
+                [145.48, 488.26],
+                [136.45, 494.25],
+                [126.81, 498.74],
+                [116.73, 501.68],
+                [106.38, 503.0],
+                [95.91, 502.66],
+                [85.52, 500.59],
+                [75.36, 496.75],
+                [65.61, 491.07],
+                [56.43, 483.51],
+                [48.0, 474.0]
+              ],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [79, 450, 127, 498],
+              "fill": "blue",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [90, 461, 116, 487],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "ellipse",
+              "box": [96, 460, 105, 469],
+              "fill": "light",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [54, 457],
+                [60.3, 448.54],
+                [67.57, 441.62],
+                [75.62, 436.22],
+                [84.26, 432.3],
+                [93.28, 429.82],
+                [102.5, 428.75],
+                [111.72, 429.06],
+                [120.74, 430.7],
+                [129.38, 433.66],
+                [137.43, 437.88],
+                [144.7, 443.34],
+                [151.0, 450.0]
+              ],
+              "stroke": "ink",
+              "width": 3
+            },
+            {
+              "shape": "line",
+              "points": [
+                [73, 503],
+                [77.79, 504.6],
+                [82.65, 505.92],
+                [87.56, 506.94],
+                [92.52, 507.67],
+                [97.5, 508.1],
+                [102.5, 508.25],
+                [107.5, 508.1],
+                [112.48, 507.67],
+                [117.44, 506.94],
+                [122.35, 505.92],
+                [127.21, 504.6],
+                [132.0, 503.0]
+              ],
+              "stroke": "line",
+              "width": 1
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [240, 346],
+                [252, 317],
+                [264, 346]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [248, 328],
+                [252, 317],
+                [256, 328]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [240, 346, 264, 600],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [240, 600, 264, 609],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [240, 609, 264, 621],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 4,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [248, 349],
+                [248, 597]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [256, 349],
+                [256, 597]
+              ],
+              "stroke": "clay",
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0
+            },
+            {
+              "p": 0.18
+            },
+            {
+              "p": 0.65,
+              "dx": 183
+            }
+          ],
+          "id": "slide"
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [255, 286],
+              "value": "قريب",
+              "size": 21,
+              "fill": "clay",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.06,
+              "opacity": 0
+            },
+            {
+              "p": 0.23,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [436, 286],
+              "value": "بعيد",
+              "size": 21,
+              "fill": "blue",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.54,
+              "opacity": 0
+            },
+            {
+              "p": 0.74,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "trace": {
+            "points": [
+              [254, 631],
+              [436, 631]
+            ],
+            "stroke": "blue",
+            "width": 2,
+            "arrow": true
+          },
+          "keys": [
+            {
+              "p": 0,
+              "progress": 0
+            },
+            {
+              "p": 0.22,
+              "progress": 0
+            },
+            {
+              "p": 0.73,
+              "progress": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "The original wide cone remains visibly shaded as the live cone shrinks and lands at the far mark."
+    },
+    {
+      "seconds": 7.05,
+      "line": "لما تقرّب إيدك من الكاميرا، ممكن تغطي عمارة كاملة وراها. هنا نفس الخدعة.",
+      "layout": "body",
+      "label": "جرّب بإيدك",
+      "transition": "cut",
+      "sfx": [
+        {
+          "type": "whoosh",
+          "p": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [59, 312, 485, 628],
+              "fill": "sky",
+              "stroke": "line",
+              "radius": 5,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [60, 574],
+                [177, 551],
+                [274, 571],
+                [485, 559],
+                [485, 628],
+                [60, 628]
+              ],
+              "fill": "light",
+              "stroke": "line",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [299, 365, 431, 559],
+              "fill": "sand",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [289, 354, 442, 366],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [352, 519, 377, 559],
+              "fill": "navy",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [314, 383, 338, 410],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [326, 383],
+                [326, 410]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [353, 383, 377, 410],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [365, 383],
+                [365, 410]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [392, 383, 416, 410],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [404, 383],
+                [404, 410]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [299, 416],
+                [431, 416]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [314, 427, 338, 454],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [326, 427],
+                [326, 454]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [353, 427, 377, 454],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [365, 427],
+                [365, 454]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [392, 427, 416, 454],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [404, 427],
+                [404, 454]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [299, 460],
+                [431, 460]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [314, 471, 338, 498],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [326, 471],
+                [326, 498]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [353, 471, 377, 498],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [365, 471],
+                [365, 498]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [392, 471, 416, 498],
+              "fill": "sky",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [404, 471],
+                [404, 498]
+              ],
+              "stroke": "blue",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [299, 504],
+                [431, 504]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [66, 591],
+                [486, 591]
+              ],
+              "stroke": "line",
+              "width": 2
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "polygon",
+              "points": [
+                [260, 519],
+                [257.27, 515.15],
+                [254.55, 511.11],
+                [251.81, 506.91],
+                [249.04, 502.56],
+                [246.19, 498.08],
+                [243.25, 493.5],
+                [240.18, 488.84],
+                [236.96, 484.11],
+                [233.56, 479.34],
+                [229.95, 474.56],
+                [226.11, 469.77],
+                [222.0, 465.0],
+                [219.35, 462.45],
+                [217.38, 459.84],
+                [216.06, 457.23],
+                [215.37, 454.7],
+                [215.28, 452.31],
+                [215.75, 450.12],
+                [216.77, 448.21],
+                [218.3, 446.63],
+                [220.31, 445.45],
+                [222.79, 444.75],
+                [225.69, 444.57],
+                [229.0, 445.0],
+                [231.69, 446.14],
+                [234.25, 447.51],
+                [236.69, 449.08],
+                [239.0, 450.78],
+                [241.19, 452.56],
+                [243.25, 454.38],
+                [245.19, 456.17],
+                [247.0, 457.89],
+                [248.69, 459.48],
+                [250.25, 460.9],
+                [251.69, 462.09],
+                [253.0, 463.0],
+                [252.46, 456.24],
+                [251.88, 449.5],
+                [251.3, 442.84],
+                [250.74, 436.33],
+                [250.25, 430.03],
+                [249.88, 424.0],
+                [249.64, 418.3],
+                [249.59, 413.0],
+                [249.77, 408.16],
+                [250.2, 403.83],
+                [250.93, 400.09],
+                [252.0, 397.0],
+                [253.35, 393.87],
+                [254.86, 391.45],
+                [256.5, 389.72],
+                [258.22, 388.63],
+                [259.99, 388.15],
+                [261.75, 388.25],
+                [263.47, 388.89],
+                [265.11, 390.04],
+                [266.62, 391.66],
+                [267.97, 393.71],
+                [269.11, 396.17],
+                [270.0, 399.0],
+                [270.73, 404.2],
+                [271.42, 408.84],
+                [272.08, 412.98],
+                [272.7, 416.7],
+                [273.3, 420.06],
+                [273.88, 423.12],
+                [274.43, 425.96],
+                [274.96, 428.63],
+                [275.48, 431.2],
+                [276.0, 433.75],
+                [276.5, 436.32],
+                [277.0, 439.0],
+                [278.13, 436.98],
+                [279.06, 433.59],
+                [279.81, 429.09],
+                [280.44, 423.74],
+                [280.99, 417.79],
+                [281.5, 411.5],
+                [282.01, 405.13],
+                [282.56, 398.93],
+                [283.19, 393.16],
+                [283.94, 388.07],
+                [284.87, 383.94],
+                [286.0, 381.0],
+                [288.3, 378.41],
+                [290.68, 376.59],
+                [293.06, 375.5],
+                [295.41, 375.07],
+                [297.66, 375.26],
+                [299.75, 376.0],
+                [301.64, 377.24],
+                [303.26, 378.93],
+                [304.56, 381.0],
+                [305.49, 383.41],
+                [305.99, 386.09],
+                [306.0, 389.0],
+                [305.73, 394.59],
+                [305.44, 399.85],
+                [305.16, 404.8],
+                [304.89, 409.44],
+                [304.66, 413.8],
+                [304.5, 417.88],
+                [304.42, 421.68],
+                [304.44, 425.22],
+                [304.59, 428.52],
+                [304.89, 431.57],
+                [305.35, 434.39],
+                [306.0, 437.0],
+                [308.36, 434.7],
+                [310.47, 431.44],
+                [312.36, 427.41],
+                [314.07, 422.81],
+                [315.65, 417.86],
+                [317.12, 412.75],
+                [318.54, 407.68],
+                [319.93, 402.85],
+                [321.33, 398.47],
+                [322.78, 394.73],
+                [324.33, 391.84],
+                [326.0, 390.0],
+                [328.47, 388.39],
+                [330.86, 387.51],
+                [333.11, 387.31],
+                [335.19, 387.74],
+                [337.04, 388.74],
+                [338.62, 390.25],
+                [339.9, 392.22],
+                [340.81, 394.59],
+                [341.33, 397.31],
+                [341.39, 400.32],
+                [340.97, 403.57],
+                [340.0, 407.0],
+                [339.02, 412.47],
+                [338.1, 417.39],
+                [337.25, 421.81],
+                [336.48, 425.78],
+                [335.81, 429.33],
+                [335.25, 432.5],
+                [334.81, 435.34],
+                [334.52, 437.89],
+                [334.38, 440.19],
+                [334.4, 442.28],
+                [334.6, 444.2],
+                [335.0, 446.0],
+                [337.25, 443.65],
+                [339.49, 440.69],
+                [341.7, 437.27],
+                [343.89, 433.52],
+                [346.03, 429.59],
+                [348.12, 425.62],
+                [350.15, 421.76],
+                [352.11, 418.15],
+                [353.98, 414.92],
+                [355.76, 412.23],
+                [357.44, 410.21],
+                [359.0, 409.0],
+                [361.79, 408.72],
+                [364.18, 408.88],
+                [366.17, 409.44],
+                [367.78, 410.37],
+                [369.01, 411.65],
+                [369.88, 413.25],
+                [370.39, 415.14],
+                [370.56, 417.3],
+                [370.39, 419.69],
+                [369.9, 422.29],
+                [369.1, 425.07],
+                [368.0, 428.0],
+                [366.35, 433.92],
+                [364.88, 439.69],
+                [363.58, 445.33],
+                [362.41, 450.85],
+                [361.35, 456.28],
+                [360.38, 461.62],
+                [359.46, 466.91],
+                [358.59, 472.15],
+                [357.73, 477.36],
+                [356.87, 482.56],
+                [355.96, 487.77],
+                [355.0, 493.0],
+                [353.82, 497.78],
+                [352.33, 502.15],
+                [350.59, 506.17],
+                [348.67, 509.89],
+                [346.61, 513.36],
+                [344.5, 516.62],
+                [342.39, 519.75],
+                [340.33, 522.78],
+                [338.41, 525.77],
+                [336.67, 528.76],
+                [335.18, 531.82],
+                [334.0, 535.0],
+                [333.56, 538.02],
+                [333.24, 541.05],
+                [333.03, 544.06],
+                [332.93, 547.04],
+                [332.92, 549.94],
+                [333.0, 552.75],
+                [333.17, 555.43],
+                [333.41, 557.96],
+                [333.72, 560.31],
+                [334.09, 562.45],
+                [334.52, 564.36],
+                [335.0, 566.0],
+                [327.83, 566.5],
+                [320.83, 566.97],
+                [313.98, 567.41],
+                [307.3, 567.78],
+                [300.76, 568.07],
+                [294.38, 568.25],
+                [288.13, 568.31],
+                [282.04, 568.22],
+                [276.08, 567.97],
+                [270.25, 567.53],
+                [264.56, 566.88],
+                [259.0, 566.0],
+                [259.38, 562.12],
+                [259.98, 558.42],
+                [260.7, 554.86],
+                [261.48, 551.37],
+                [262.23, 547.9],
+                [262.88, 544.38],
+                [263.33, 540.75],
+                [263.52, 536.96],
+                [263.36, 532.95],
+                [262.77, 528.66],
+                [261.68, 524.03],
+                [260.0, 519.0]
+              ],
+              "fill": "skin",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [251, 473],
+                [256.06, 474.19],
+                [260.75, 475.73],
+                [265.05, 477.62],
+                [268.96, 479.85],
+                [272.49, 482.4],
+                [275.62, 485.25],
+                [278.36, 488.39],
+                [280.7, 491.81],
+                [282.64, 495.5],
+                [284.17, 499.44],
+                [285.29, 503.61],
+                [286.0, 508.0]
+              ],
+              "stroke": "clay",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [283, 477],
+                [288.66, 478.75],
+                [294.13, 480.03],
+                [299.39, 480.86],
+                [304.41, 481.26],
+                [309.16, 481.26],
+                [313.62, 480.88],
+                [317.78, 480.14],
+                [321.59, 479.07],
+                [325.05, 477.7],
+                [328.12, 476.05],
+                [330.77, 474.14],
+                [333.0, 472.0]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [259, 553, 337, 585],
+              "fill": "blue",
+              "stroke": "ink",
+              "radius": 5,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [263, 563],
+                [333, 563]
+              ],
+              "stroke": "light",
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.38,
+              "dx": -117
+            },
+            {
+              "p": 0.14,
+              "scale": 0.38,
+              "dx": -117
+            },
+            {
+              "p": 0.62,
+              "scale": 1.48,
+              "dx": 100,
+              "dy": -12
+            },
+            {
+              "p": 1,
+              "scale": 1.48,
+              "dx": 100,
+              "dy": -12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [175, 570],
+              "value": "نفس الإيد",
+              "size": 16,
+              "fill": "blue",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.65,
+              "opacity": 0
+            },
+            {
+              "p": 0.84,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "Foreground hand expands to overlap the miniature-looking building."
+    },
+    {
+      "seconds": 6.1,
+      "line": "قُرب القلم بيكبّر صورته في المشهد. أول ما ترجّعه جنب التاني، القياس نفسه تاني.",
+      "layout": "body",
+      "label": "رجّع القلم",
+      "transition": "cut",
+      "sfx": [
+        {
+          "type": "tap",
+          "p": 0.51
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [48, 276, 492, 638],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 5,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [71, 294, 161, 398],
+              "fill": "sky",
+              "stroke": "line",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [115, 295],
+                [115, 398]
+              ],
+              "stroke": "light",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [73, 340],
+                [159, 340]
+              ],
+              "stroke": "light",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [73, 378],
+                [97, 360],
+                [111, 373],
+                [136, 353],
+                [159, 377],
+                [159, 396],
+                [73, 396]
+              ],
+              "fill": "olive",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [381, 310, 462, 362],
+              "fill": "sand",
+              "stroke": "line",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [389, 334],
+                [451, 334]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [75, 467],
+                [166, 343],
+                [390, 343],
+                [464, 467],
+                [464, 511],
+                [75, 511]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [75, 467],
+                [464, 467]
+              ],
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [93, 511],
+                [90, 595]
+              ],
+              "stroke": "ink",
+              "width": 5
+            },
+            {
+              "shape": "line",
+              "points": [
+                [448, 511],
+                [453, 595]
+              ],
+              "stroke": "ink",
+              "width": 5
+            },
+            {
+              "shape": "line",
+              "points": [
+                [54, 595],
+                [486, 595]
+              ],
+              "stroke": "line",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [124.1, 392],
+                [419.9, 392]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [116.9, 416],
+                [427.1, 416]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [110.0, 439],
+                [434.0, 439]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [219, 350],
+                [171, 463]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [272, 347],
+                [256, 466]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [327, 347],
+                [342, 465]
+              ],
+              "stroke": "line",
+              "width": 1
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [232, 366, 333, 386],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [219, 376],
+                [233, 366],
+                [233, 386]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [219, 376],
+                [225, 371],
+                [225, 381]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [234, 373],
+                [319, 373]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [234, 380],
+                [319, 380]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [318, 366, 326, 386],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 1,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [326, 366, 337, 386],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 3,
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 0.9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [202, 444, 338, 464],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [189, 454],
+                [203, 444],
+                [203, 464]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [189, 454],
+                [195, 449],
+                [195, 459]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [204, 451],
+                [324, 451]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [204, 458],
+                [324, 458]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [323, 444, 331, 464],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 1,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [331, 444, 342, 464],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 3,
+              "width": 1
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [452, 460],
+                [444.2, 458.32],
+                [436.8, 456.34],
+                [429.77, 454.12],
+                [423.07, 451.74],
+                [416.7, 449.26],
+                [410.62, 446.75],
+                [404.82, 444.28],
+                [399.26, 441.93],
+                [393.92, 439.75],
+                [388.78, 437.82],
+                [383.82, 436.22],
+                [379.0, 435.0],
+                [375.19, 433.97],
+                [371.29, 433.38],
+                [367.31, 433.17],
+                [363.3, 433.33],
+                [359.27, 433.83],
+                [355.25, 434.62],
+                [351.28, 435.69],
+                [347.37, 437.0],
+                [343.56, 438.52],
+                [339.88, 440.21],
+                [336.35, 442.05],
+                [333.0, 444.0],
+                [329.74, 444.41],
+                [326.47, 444.66],
+                [323.23, 444.83],
+                [320.07, 444.96],
+                [317.02, 445.13],
+                [314.12, 445.38],
+                [311.41, 445.77],
+                [308.93, 446.37],
+                [306.7, 447.23],
+                [304.78, 448.42],
+                [303.2, 449.99],
+                [302.0, 452.0],
+                [301.66, 454.85],
+                [302.1, 457.41],
+                [303.27, 459.67],
+                [305.11, 461.63],
+                [307.58, 463.28],
+                [310.62, 464.62],
+                [314.19, 465.66],
+                [318.22, 466.37],
+                [322.67, 466.77],
+                [327.49, 466.84],
+                [332.61, 466.58],
+                [338.0, 466.0],
+                [341.57, 465.57],
+                [344.81, 465.29],
+                [347.78, 465.2],
+                [350.52, 465.33],
+                [353.08, 465.71],
+                [355.5, 466.38],
+                [357.84, 467.35],
+                [360.15, 468.67],
+                [362.47, 470.36],
+                [364.85, 472.46],
+                [367.35, 474.99],
+                [370.0, 478.0],
+                [375.03, 482.98],
+                [380.59, 487.42],
+                [386.61, 491.31],
+                [393.04, 494.67],
+                [399.81, 497.48],
+                [406.88, 499.75],
+                [414.17, 501.48],
+                [421.63, 502.67],
+                [429.2, 503.31],
+                [436.83, 503.42],
+                [444.45, 502.98],
+                [452.0, 502.0]
+              ],
+              "fill": "skin",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [432, 464, 461, 505],
+              "fill": "blue",
+              "stroke": "ink",
+              "radius": 4,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [437, 469],
+                [437, 500]
+              ],
+              "stroke": "light",
+              "width": 1
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "scale": 1.55,
+              "dx": -37,
+              "dy": 64
+            },
+            {
+              "p": 0.11,
+              "scale": 1.55,
+              "dx": -37,
+              "dy": 64
+            },
+            {
+              "p": 0.61,
+              "scale": 0.69,
+              "dx": 41,
+              "dy": -57
+            },
+            {
+              "p": 1,
+              "scale": 0.69,
+              "dx": 41,
+              "dy": -57
+            }
+          ],
+          "origin": [274, 456]
+        },
+        {
+          "items": [
+            {
+              "shape": "text",
+              "at": [274, 542],
+              "value": "رجع لنفس المسافة",
+              "size": 19,
+              "fill": "blue",
+              "bold": true
+            },
+            {
+              "shape": "text",
+              "at": [274, 569],
+              "value": "نفس القلم",
+              "size": 18,
+              "fill": "olive",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.57,
+              "opacity": 0
+            },
+            {
+              "p": 0.73,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "The foreground size returns to the rear pencil's size."
+    },
+    {
+      "seconds": 6.3,
+      "line": "الطول ثابت. اللي اتغيّر هو مسافة القلم، وزاوية رؤيتك ليه.",
+      "layout": "recap",
+      "label": "الخلاصة",
+      "transition": "cut",
+      "sfx": [
+        {
+          "type": "chime",
+          "p": 0.26
+        }
+      ],
+      "layers": [
+        {
+          "items": [
+            {
+              "shape": "rect",
+              "box": [50, 268, 490, 646],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 5,
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [270, 282],
+              "value": "ليه القريب بيبان أكبر؟",
+              "size": 25,
+              "fill": "ink",
+              "bold": true
+            },
+            {
+              "shape": "line",
+              "points": [
+                [70, 339],
+                [470, 339]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [70, 355, 470, 526],
+              "fill": "light",
+              "stroke": "line",
+              "radius": 5,
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [270, 360],
+                [270, 521]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "ellipse",
+              "box": [80, 412, 112, 436],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "ellipse",
+              "box": [89, 417, 103, 431],
+              "fill": "blue",
+              "stroke": null,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [112, 424],
+                [236, 424]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [224, 419],
+                [236, 390],
+                [248, 419]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [232, 401],
+                [236, 390],
+                [240, 401]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [224, 419, 248, 437],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [224, 437, 248, 446],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [224, 446, 248, 458],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 4,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [232, 422],
+                [232, 434]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [240, 422],
+                [240, 434]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "text",
+              "at": [166.0, 492],
+              "value": "بعيد",
+              "size": 14,
+              "fill": "blue",
+              "bold": true
+            },
+            {
+              "shape": "ellipse",
+              "box": [303, 412, 335, 436],
+              "fill": "light",
+              "stroke": "ink",
+              "width": 1
+            },
+            {
+              "shape": "ellipse",
+              "box": [312, 417, 326, 431],
+              "fill": "clay",
+              "stroke": null,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [335, 424],
+                [402, 424]
+              ],
+              "stroke": "line",
+              "width": 1
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [390, 419],
+                [402, 390],
+                [414, 419]
+              ],
+              "fill": "sand",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [398, 401],
+                [402, 390],
+                [406, 401]
+              ],
+              "fill": "ink",
+              "stroke": "ink",
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [390, 419, 414, 437],
+              "fill": "gold",
+              "stroke": "ink",
+              "radius": 2,
+              "width": 2
+            },
+            {
+              "shape": "rect",
+              "box": [390, 437, 414, 446],
+              "fill": "light",
+              "stroke": "ink",
+              "radius": 0,
+              "width": 1
+            },
+            {
+              "shape": "rect",
+              "box": [390, 446, 414, 458],
+              "fill": "rose",
+              "stroke": "ink",
+              "radius": 4,
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [398, 422],
+                [398, 434]
+              ],
+              "stroke": "light",
+              "width": 1
+            },
+            {
+              "shape": "line",
+              "points": [
+                [406, 422],
+                [406, 434]
+              ],
+              "stroke": "clay",
+              "width": 1
+            },
+            {
+              "shape": "text",
+              "at": [360.5, 492],
+              "value": "قريب",
+              "size": 14,
+              "fill": "clay",
+              "bold": true
+            },
+            {
+              "shape": "line",
+              "points": [
+                [236, 390],
+                [112, 424],
+                [236, 458]
+              ],
+              "stroke": "blue",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [402, 390],
+                [335, 424],
+                [402, 458]
+              ],
+              "stroke": "clay",
+              "width": 2
+            },
+            {
+              "shape": "line",
+              "points": [
+                [70, 538],
+                [470, 538]
+              ],
+              "stroke": "line",
+              "width": 1
+            }
+          ],
+          "keys": []
+        },
+        {
+          "items": [
+            {
+              "shape": "ellipse",
+              "box": [437, 553, 459, 575],
+              "fill": "olive",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [448, 555],
+              "value": "1",
+              "size": 12,
+              "fill": "light",
+              "bold": true
+            },
+            {
+              "shape": "text",
+              "at": [260, 555],
+              "value": "القلم نفسه ثابت",
+              "size": 14,
+              "fill": "olive",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.13,
+              "opacity": 0
+            },
+            {
+              "p": 0.29,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "ellipse",
+              "box": [437, 581, 459, 603],
+              "fill": "clay",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [448, 583],
+              "value": "2",
+              "size": 12,
+              "fill": "light",
+              "bold": true
+            },
+            {
+              "shape": "text",
+              "at": [260, 583],
+              "value": "القريب ياخد زاوية أكبر",
+              "size": 14,
+              "fill": "clay",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.25,
+              "opacity": 0
+            },
+            {
+              "p": 0.41,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "ellipse",
+              "box": [437, 609, 459, 631],
+              "fill": "blue",
+              "stroke": null,
+              "width": 2
+            },
+            {
+              "shape": "text",
+              "at": [448, 611],
+              "value": "3",
+              "size": 12,
+              "fill": "light",
+              "bold": true
+            },
+            {
+              "shape": "text",
+              "at": [260, 611],
+              "value": "البعيد ياخد زاوية أصغر",
+              "size": 14,
+              "fill": "blue",
+              "bold": true
+            }
+          ],
+          "keys": [
+            {
+              "p": 0,
+              "opacity": 0
+            },
+            {
+              "p": 0.37,
+              "opacity": 0
+            },
+            {
+              "p": 0.53,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "visual_proof": "Numbered final reading card."
+    }
+  ]
+}

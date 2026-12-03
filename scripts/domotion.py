@@ -14,7 +14,8 @@ import wave
 
 from PIL import Image, ImageDraw, features
 
-from art import H, PALETTE, W, caption_layout, color, draw_caption, label_font, page, place, sample, sprite, text
+from art import H, PALETTE, W, caption_layout, color, draw_caption, label_font, page, sprite, text
+from motion import compose
 from timeline import FPS, captions, keys_for, reconcile, require, timed_scenes, validate, validate_brand, words
 
 
@@ -96,7 +97,8 @@ def rebase_brand_logo(plan,source,destination):
 
 class Shot:
     def __init__(self,scene,frames,word_times,scale,background,palette):
-        self.layers = [(layer,sprite(layer,scale,palette),keys_for(layer,word_times,frames/FPS))
+        self.layers = [(layer,None if "trace" in layer else sprite(layer,scale,palette),
+                        keys_for(layer,word_times,frames/FPS))
                        for layer in scene["layers"]]
         self.scene = scene
         self.palette = palette
@@ -129,8 +131,7 @@ class Shot:
     def frame(self,index):
         position = index/max(1,self.frames-1)
         canvas = self.page.copy()
-        for layer,rendered,keys in self.layers:
-            place(canvas,layer,rendered,sample(keys,position),self.scale)
+        compose(canvas,self.layers,position,self.scale,self.palette)
         result = self.footer.copy()
         result.paste(canvas,(0,0),self.mask)
         now = index/FPS

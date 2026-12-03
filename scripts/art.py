@@ -1,6 +1,7 @@
 """Illustrate and animate original flat artwork using coordinates on a 540×960 page."""
 from functools import lru_cache
 from itertools import groupby
+from math import cos, radians, sin
 from pathlib import Path
 from unicodedata import bidirectional
 
@@ -240,11 +241,24 @@ def sample(keys, time):
     return keys[-1]["state"]
 
 
+
+def transform_point(layer,asset,state,point,scale):
+    image,offset = asset
+    center = (offset[0]+image.width/2,offset[1]+image.height/2)
+    pivot = tuple(v*scale for v in layer["origin"]) if "origin" in layer else center
+    cx,cy = pivot
+    px,py = point
+    dx,dy = (px-cx)*state["scale"],(py-cy)*state["scale"]
+    angle = radians(state["angle"])
+    return (cx+dx*cos(angle)-dy*sin(angle)+(layer.get("x",0)+state["dx"])*scale,
+            cy+dx*sin(angle)+dy*cos(angle)+(layer.get("y",0)+state["dy"])*scale)
+
 def place(canvas, layer, rendered, state, scale):
     if state["opacity"] <= 0:
         return
     image, offset = rendered
-    center_x, center_y = offset[0]+image.width/2,offset[1]+image.height/2
+    original_center = (offset[0]+image.width/2,offset[1]+image.height/2)
+    center_x,center_y = transform_point(layer,rendered,state,original_center,scale)
     zoom = state["scale"]
     if abs(zoom-1) > .001:
         image = image.resize((max(1,round(image.width*zoom)),max(1,round(image.height*zoom))),
@@ -254,6 +268,6 @@ def place(canvas, layer, rendered, state, scale):
     mask = image.getchannel("A")
     if state["opacity"] < 1:
         mask = mask.point(lambda n:round(n*state["opacity"]))
-    x = round((layer.get("x",0)+state["dx"])*scale+center_x-image.width/2)
-    y = round((layer.get("y",0)+state["dy"])*scale+center_y-image.height/2)
+    x = round(center_x-image.width/2)
+    y = round(center_y-image.height/2)
     canvas.paste(image,(x,y),mask)

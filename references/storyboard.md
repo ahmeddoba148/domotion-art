@@ -42,9 +42,31 @@ A layer has optional `x` and `y` offsets, and either an `items` array of shapes 
 | line, polygon | `points: [[x,y],[x,y],...]` |
 | text | `at: [x,y]`, `value`. Optional size, bold, anchor. |
 
-Shapes accept `fill`, `stroke`, `width` as relevant. Use palette names ink, muted, paper, line, grid, clay, rose, olive, blue, sky, navy, sand, light, skin, gold or night. Hex colors work for localized details. Put coordinated detail in the same layer so the elements move together. Rotation and scaling pivot around the drawing layer’s bounding-box center. Use separate layers where parts must rotate around different points.
+Shapes accept `fill`, `stroke`, `width` as relevant. Use palette names ink, muted, paper, line, grid, clay, rose, olive, blue, sky, navy, sand, light, skin, gold or night. Hex colors work for localized details. Put coordinated detail in the same layer so the elements move together. Rotation and scaling pivot around the drawing layer’s bounding-box center, or the optional `origin: [x,y]` in its original artwork coordinates. Use separate layers for moving parts around their physical pivots.
 
 A keyframe supplies `p` (strictly increasing fractions from 0 to 1) and any of `dx`, `dy`, `scale`, `angle`, `opacity`. Unspecified properties inherit the previous key. `ease` is smooth by default and may be linear. `word` optionally binds the key to a zero-based word index in the current line. Keep word-bound keys in speech order. Place an explicit base key at fraction zero when starting hidden or offset.
+
+## Motion inside the picture
+
+### Reveals
+
+To expose internal detail, stage the detail on its own artwork layer with `"reveal":{"type":"iris","center":[0.45,0.5]}`. Put `progress: 0` and `progress: 1` on movement keys alongside their `p` values. The center is normalized to the artwork bounds. Directional types `left`, `right`, `up`, and `down` reveal artwork from the respective starting side or direction (`up` grows from the bottom). A revealed layer keeps its position and movement. Use it over familiar geometry so the relationship remains obvious.
+
+### Traced paths
+
+Give moving artwork an `id`. Insert a separate `trace` layer at the desired position in the layer stack. Every point is either a page coordinate or a point in the original drawing of another layer. The renderer follows the referenced layer through translation, rotation, and zoom. A `trace` can appear behind or in front of its subject.
+
+```json
+{
+  "trace": {
+    "points": [[158, 448], {"layer":"pencil","at":[255, 322]}],
+    "stroke":"clay", "width":3, "arrow":true
+  },
+  "keys":[{"p":0,"progress":0},{"p":0.42,"progress":1}]
+}
+```
+
+Optional `dash` is a segment length in virtual pixels. For a measured angle, supply three points in the order first endpoint, vertex, second endpoint and add `arc_radius`. The arc follows the two rays as the subject moves. Optional `fill` colors the measured sector. A trace's drawing length and opacity can animate with the same word-linked keys as normal art.
 
 ## Branding
 

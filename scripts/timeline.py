@@ -9,7 +9,7 @@ import unicodedata
 from art import ACTORS, PALETTE, SHAPES
 
 FPS = 30
-STATE = {"dx":0, "dy":0, "scale":1, "angle":0, "opacity":1}
+STATE = {"dx":0, "dy":0, "scale":1, "angle":0, "opacity":1, "progress":1}
 SOUNDS = {"tap", "pop", "whoosh", "chime"}
 BRAND_POSITIONS = {"top-left", "top-right", "bottom-left", "bottom-right"}
 HEX_COLOR = re.compile(r"#[0-9A-Fa-f]{6}")
@@ -71,6 +71,41 @@ def validate_brand(brand):
             "Brand palette values must be #RRGGBB colors")
     return brand
 
+
+def validate_trace(trace,where,ids):
+    require(isinstance(trace,dict),f"{where}: trace needs a configuration object")
+    points = trace.get("points")
+    require(isinstance(points,list) and len(points)>=2,f"{where}: trace needs at least two points")
+    for point in points:
+        if isinstance(point,dict):
+            require(isinstance(point.get("layer"),str) and point["layer"] in ids and
+                    check_tuple(point.get("at"),2),f"{where}: trace anchor must reference an artwork layer")
+        else:
+            require(check_tuple(point,2),f"{where}: trace points must be [x,y] or artwork anchors")
+    require(numeric(trace.get("width",2)) and 0<trace.get("width",2)<=20,f"{where}: invalid trace width")
+    if "arc_radius" in trace:
+        radius = trace["arc_radius"]
+        require(len(points)==3 and numeric(radius) and 1<=radius<=260,
+                f"{where}: angle arc needs [first ray endpoint, vertex, last endpoint] and a radius")
+    if "fill" in trace:
+        require("arc_radius" in trace and isinstance(trace["fill"],str),
+                f"{where}: fill is allowed on a traced angle arc")
+    if "dash" in trace:
+        require(numeric(trace["dash"]) and 1<=trace["dash"]<=60,f"{where}: invalid dash length")
+
+
+def artwork_ids(layers,where):
+    ids = set()
+    for layer in layers:
+        require(isinstance(layer,dict),f"{where}: expected a layer object")
+        if "id" in layer:
+            name = layer["id"]
+            require("trace" not in layer and isinstance(name,str) and name and name not in ids,
+                    f"{where}: artwork ids must be distinct nonempty strings")
+            ids.add(name)
+    return ids
+
+
 def validate(plan):
     require(isinstance(plan,dict) and plan.get("version")==1,"Storyboard version must be 1")
     require(isinstance(plan.get("title"),str) and plan["title"].strip(),"Provide a title")
@@ -113,14 +148,29 @@ def validate(plan):
                 previous = end - .00001
         layers = scene.get("layers")
         require(isinstance(layers,list) and 1 <= len(layers) <= 36,f"{where}: provide 1–36 art layers")
+        ids = artwork_ids(layers,where)
         for layer_no,layer in enumerate(layers,1):
             layer_where = f"{where}, layer {layer_no}"
-            require(isinstance(layer,dict) and (layer.get("kind") in ACTORS or bool(layer.get("items"))),
-                    f"{layer_where}: choose a built-in actor or supply items")
+            if "trace" in layer:
+                validate_trace(layer["trace"],layer_where,ids)
+                require(not any(k in layer for k in ("kind","items","reveal")),
+                        f"{layer_where}: trace must be a distinct layer")
+            else:
+                require(layer.get("kind") in ACTORS or bool(layer.get("items")),
+                        f"{layer_where}: choose an actor, artwork items or a trace")
+            if "reveal" in layer:
+                reveal = layer["reveal"]
+                require(isinstance(reveal,dict) and reveal.get("type") in {"iris","left","right","up","down"},
+                        f"{layer_where}: unknown reveal type")
+                center = reveal.get("center",[.5,.5])
+                require(check_tuple(center,2) and all(0<=v<=1 for v in center),
+                        f"{layer_where}: iris center must be normalized")
             items = layer.get("items",[])
             require(isinstance(items,list),f"{layer_where}: items must be an array")
             require(all(numeric(layer.get(axis,0)) for axis in ("x","y")),
                     f"{layer_where}: x and y must be numbers")
+            if "origin" in layer:
+                require(check_tuple(layer["origin"],2),f"{layer_where}: origin must be [x,y]")
             for shape_no,item in enumerate(items,1):
                 validate_shape(item,f"{layer_where}, shape {shape_no}")
             sequence = layer.get("keys",[])
@@ -133,7 +183,8 @@ def validate(plan):
                 for field in STATE:
                     if field in key:
                         require(numeric(key[field]),f"{where}: invalid motion value {field}")
-                require(.1 <= key.get("scale",1) <= 4 and 0 <= key.get("opacity",1) <= 1,
+                require(.1 <= key.get("scale",1) <= 4 and 0 <= key.get("opacity",1) <= 1 and
+                        0 <= key.get("progress",1) <= 1,
                         f"{where}: invalid scale or opacity")
                 require(key.get("ease","smooth") in {"smooth","linear"},f"{where}: unknown easing")
                 if "word" in key:

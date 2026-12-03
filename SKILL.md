@@ -5,7 +5,7 @@ description: Create reference-style 9:16 Egyptian Arabic illustrated motion expl
 
 # DOMOTION ART
 
-Turn the user's topic into a rendered vertical episode. Read [visual direction](references/visual-direction.md), then [storyboard format](references/storyboard.md). Use [the example](references/example.json) to see the complete executable format. Give the user Arabic output by default. Egyptian speech is supplied as an optional audio file. Start with an unbranded video and add only the visual identity the user provides.
+Turn the user's topic into a rendered vertical episode. Read [visual direction](references/visual-direction.md), then [storyboard format](references/storyboard.md). Use the [small example](references/example.json) for syntax and [production episodes](references/production.md) for full scene progression and reusable mechanisms. Give the user Arabic output by default. Egyptian speech is supplied as an optional audio file. Start with an unbranded video and add only the visual identity the user provides.
 
 ## Produce an episode
 
@@ -13,15 +13,17 @@ Turn the user's topic into a rendered vertical episode. Read [visual direction](
 2. Work from the idea or supplied source. Translate source material into natural spoken Egyptian Arabic. Preserve names, figures and meaning. Verify specialized factual claims before committing them to the script. Make fiction legible as fiction.
 3. Draft the narration and picture together. Start with a recognizable situation and a visible change that makes the question meaningful. Build a cause-and-effect chain, show a familiar analogy when it clarifies a mechanism, and close with a numbered visual recap. Aim for 75–110 seconds by default, following the user's requested duration when given. For a brief demo without a specified duration, use 20–35 seconds.
 4. Author a complete `storyboard.json`. Draw subject-specific elements with editable primitive layers and use the built-in characters and props where useful. Reuse the same object geometry and colors across views. Give each beat its own action inside the artwork. Choose accents and motion cues based on the words the user will actually hear.
-5. Run the renderer. It writes the MP4, a separate Arabic SRT and the timed Egyptian script. Keep the storyboard beside them for later editing or voice import.
+5. Render a preview. Produce a contact sheet and review in playback with the audio and captions ignored on the first pass. Correct unclear actions and retest the affected sequences. Export the full-size MP4 and keep the Arabic SRT, timed voice script and storyboard together.
 
 ```sh
 python "<skill>/scripts/domotion.py" validate storyboard.json
+python "<skill>/scripts/domotion.py" render storyboard.json --resolution preview --out preview.mp4
+python "<skill>/scripts/review.py" storyboard.json preview.mp4 --out review
 python "<skill>/scripts/domotion.py" render storyboard.json --out domotion-art.mp4
 python "<skill>/scripts/domotion.py" verify domotion-art.mp4 --storyboard storyboard.json
 ```
 
-Use `--resolution preview` for fast drafting and the default full resolution for delivery. Inspect the first frame, the first visible change, midpoint diagrams, any overlap during changes and the final recap. Correct clipped art, unreadable lettering, idle passages, accidental blank frames, broken continuity and effects without an on-screen cause. Render the corrected file and link the actual outputs.
+Use `--resolution preview` for fast drafting and the default full resolution for delivery. Check the first three seconds, the first complete mechanism and the visual payoff. If the picture cannot carry a scene by itself, give its cause and consequence visible changes, then repeat the check. Refer to the [review rubric](references/production.md#review-rubric). Confirm the export link points to the corrected render.
 
 ## Apply the user's brand
 
